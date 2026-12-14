@@ -8,6 +8,7 @@ on:
       - 'js/studio.js'
       - 'js/portraits.js'
       - 'js/portrait-gallery.js'
+      - 'Portraits/**'
 permissions:
   contents: write
 concurrency:
@@ -27,6 +28,15 @@ jobs:
         run: |
           npm pack jszip@3.10.1 --pack-destination /tmp
           tar -xOzf /tmp/jszip-3.10.1.tgz package/dist/jszip.min.js > js/jszip.js
+      - name: Index uploaded portraits
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          files = sorted(p.as_posix() for p in Path('Portraits').rglob('*') if p.is_file() and p.suffix.lower() in {'.png', '.webp', '.jpg', '.jpeg', '.gif'})
+          Path('js/portrait-manifest.js').write_text('const STUDIO_PORTRAIT_FILES = '+json.dumps(files, ensure_ascii=True, indent=2)+';\n')
+          print(f'Indexed {len(files)} images')
+          PY
       - name: Check syntax and script references
         run: |
           for f in js/*.js; do node --check "$f"; done
@@ -45,7 +55,7 @@ jobs:
           cp index.html PvZ3_Level_Studio_Interface.html
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add js/jszip.js PvZ3_Level_Studio_Interface.html
+          git add js/jszip.js js/portrait-manifest.js PvZ3_Level_Studio_Interface.html
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Build Level Studio and restore functional interface"
           git pull --rebase origin main
