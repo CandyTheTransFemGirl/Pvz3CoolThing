@@ -47,7 +47,7 @@ jobs:
               def handle_starttag(self, tag, attrs):
                   attrs = dict(attrs)
                   if tag == 'script' and 'src' in attrs:
-                      assert Path(attrs['src']).is_file(), attrs['src']
+                      assert Path(attrs['src'].split('?', 1)[0]).is_file(), attrs['src']
           Check().feed(Path('index.html').read_text())
           PY
       - name: Replace interface preview and publish build files
