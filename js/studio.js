@@ -585,3 +585,48 @@ vbBuild();
 const vbOldChoose=chooseLevel;chooseLevel=function(m){vbOldChoose(m);vbRender()};
 const vbOldLoad=loadDatabase;loadDatabase=async function(path){await vbOldLoad(path);vbRender()};
 vbRender();
+
+
+/* DynamicWaveV2 editor and independent visual battle preview. */
+function dwChild(f){return f?.children||null}
+function dwRecord(g){return dwChild(g)?.find(f=>f.num===4&&f.wire===2&&f.children)||null}
+function dwValue(f,n){return String(f.children.find(x=>x.num===n&&x.wire===0)?.value??0n)}
+function dwSet(f,n,v){const old=f.children.find(x=>x.num===n&&x.wire===0);if(old){old.value=BigInt(v);old.changed=true}else f.children.push(fieldVar(n,v));f.changed=true}
+function dwMake(start,duration,difficulty,huge){return vbMessage(2,[vbMessage(4,[fieldVar(1,start),fieldVar(2,duration),fieldVar(3,difficulty),fieldVar(4,huge?1:0)])])}
+function dwPreview(){
+ const box=$('dwPreview');box.replaceChildren();const rec=currentWaveRecord();if(!rec)return;
+ const title=vbNode('strong',selected.label);box.append(title);
+ const row=vbNode('div');row.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin:8px 0';box.append(row);
+ function tile(key,category,label){const t=vbNode('div');t.style.cssText='display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:76px;max-width:110px;padding:8px;border:1px solid #777;border-radius:8px;overflow-wrap:anywhere;text-align:center';try{addPortrait(t,key,category)}catch(e){}t.append(vbNode('span',label));row.append(t)}
+ for(const key of vbList(rec,70))tile(key,'zombies',shown(key));
+ for(const id of hordeIds(rec)){const name=verifiedMechanics.find(x=>x[0]===id)?.[1]||('Mechanic '+id);tile(name,'gimmicks',name)}
+ if(!row.children.length)row.append(vbNode('span','No explicit preview entries.'));
+ box.append(vbNode('p','Preview only: '+vbList(rec,70).length+' zombies · '+hordeIds(rec).length+' mechanics. Actual spawn pool: '+vbList(rec,68).length+' identifiers. Visual arrangement is an approximation, not the game UI.'));
+}
+function dwRender(){
+ const panel=$('dwPanel'),list=$('dwList');if(!panel)return;list.replaceChildren();const rec=currentWaveRecord();panel.hidden=!rec;if(!rec)return;
+ dwPreview();const groups=rec.children.filter(f=>f.num===2&&f.wire===2);let count=0;
+ groups.forEach((g,i)=>{const d=dwRecord(g);const row=vbNode('div');row.className='catalogItem';row.style.cssText='display:block;margin:6px 0;padding:8px';list.append(row);row.append(vbNode('strong','Wave '+(i+1)+(d?' — Dynamic V2':' — other wave type (preserved)')));if(!d)return;count++;
+ const fields=vbNode('div');fields.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:6px';row.append(fields);
+ const inputs=[];for(const [n,label] of [[1,'Start (ms)'],[2,'Duration (ms)'],[3,'Difficulty']]){const l=vbNode('label',label),e=vbNode('input');e.type='number';e.min='0';e.step='1';e.value=dwValue(d,n);l.append(e);fields.append(l);inputs.push(e)}
+ const huge=vbNode('input');huge.type='checkbox';huge.style.width='auto';huge.checked=dwValue(d,4)!=='0';const hl=vbNode('label','Huge wave ');hl.append(huge);fields.append(hl);
+ const buttons=vbNode('div');buttons.className='actions';row.append(buttons);
+ function button(name,fn){const b=vbNode('button',name);b.type='button';b.onclick=fn;buttons.append(b)}
+ function commit(){rec.changed=true;updateDirty();render(rec.children);renderGroups();dwRender()}
+ button('Apply wave',()=>{try{const values=inputs.map(e=>vbInt(e.value,0,2147483647));if(values[1]===0)throw Error('Duration must be positive');for(let j=0;j<3;j++)dwSet(d,j+1,values[j]);dwSet(d,4,huge.checked?1:0);g.changed=true;commit()}catch(e){alert(e.message)}});
+ button('Duplicate',()=>{const copy=cloneField(g);copy.changed=true;rec.children.splice(rec.children.indexOf(g)+1,0,copy);commit()});
+ button('Remove',()=>{if(!confirm('Remove this dynamic wave?'))return;rec.children.splice(rec.children.indexOf(g),1);commit()});
+ for(const [label,offset] of [['↑',-1],['↓',1]])button(label,()=>{const other=groups[i+offset];if(!other)return;const a=rec.children.indexOf(g),b=rec.children.indexOf(other);[rec.children[a],rec.children[b]]=[rec.children[b],rec.children[a]];commit()});
+ });
+ $('dwStatus').textContent=count+' editable DynamicWaveV2 records; '+(groups.length-count)+' other wave records preserved. Some levels generate waves from templates rather than explicit records.';
+}
+function dwBuild(){
+ const panel=vbNode('section');panel.id='dwPanel';panel.append(vbNode('h3','Pre-level preview'),vbNode('p','Shows independent preview zombies and board mechanics. Edit fields 70 and 35 in TU2.5 battle settings above, then apply.'));
+ const preview=vbNode('div');preview.id='dwPreview';panel.append(preview);
+ panel.append(vbNode('h3','Dynamic wave editor'),vbNode('p','Edit explicit DynamicWaveV2 records (2 / 4). Other wave types are preserved. Times are milliseconds; reordering does not automatically change timestamps.'));
+ const status=vbNode('div');status.id='dwStatus';status.className='status';panel.append(status);
+ const add=vbNode('button','Add dynamic wave');add.type='button';add.onclick=()=>{const rec=currentWaveRecord();if(!rec)return;const groups=rec.children.filter(f=>f.num===2&&f.wire===2);const last=groups.map(dwRecord).filter(Boolean).pop();const start=last?Number(dwValue(last,1))+Number(dwValue(last,2)):0;const g=dwMake(start,16000,3,false);const index=groups.length?rec.children.indexOf(groups[groups.length-1])+1:rec.children.length;rec.children.splice(index,0,g);rec.changed=true;updateDirty();render(rec.children);renderGroups();dwRender()};panel.append(add);
+ const list=vbNode('div');list.id='dwList';panel.append(list);$('verifiedBattlePanel').after(panel);
+ const old=vbRender;vbRender=function(){old();dwRender()};dwRender();
+}
+dwBuild();
