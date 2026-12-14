@@ -1,0 +1,19 @@
+PlantSelectionConfig
+====================
+
+Supports:
+  Unit Lookup Key: Sunflower
+  Unit Lookup Key: Sun-Shroom
+  Unit Lookup Key: Umbrella Leaf Tier 1
+Attackers:
+  Unit Lookup Key: Bop Choy
+  Unit Lookup Key: Cabbage-Pult
+  Unit Lookup Key: Peashooter
+  Unit Lookup Key: Spikeweed
+  Unit Lookup Key: Zaptail
+Defenders:
+  Unit Lookup Key: Iceberg Lettuce
+  Unit Lookup Key: Lime-Bomb
+  Unit Lookup Key: Potato Mine
+  Unit Lookup Key: Tangle Kelp
+  Unit Lookup Key: Wall-nut

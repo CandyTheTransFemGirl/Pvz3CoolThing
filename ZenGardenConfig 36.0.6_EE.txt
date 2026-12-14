@@ -1,0 +1,66 @@
+ZenGardenConfig
+===============
+
+Min Hearts Balance To Show Timer: 2
+Max Hearts Balance: 3
+Hearts Refresh Quantity To Grant: 3
+Super Mulch Timer Reduction: 30 Minutes
+Max Ad Timer Skips Per Day: 3
+Cost Per Min For Skip Timer: 0.2
+Item ID For Skip Timer: Gems
+Interaction To Alias Mapping:
+  Interaction Type: Bug Spray · Alias: bugspray
+  Interaction Type: Power · Alias: power
+  Interaction Type: Fertilize · Alias: fertilizer
+  Interaction Type: Bees · Alias: bees
+  Interaction Type: Play Music · Alias: playmusic
+  Interaction Type: Water · Alias: water
+  Interaction Type: Harvest · Alias: harvest
+Start Hearts Balance: 9
+Max Ad Pot Unlocks: 1
+Max Ad Boost: 3
+Ad Mon Pot Number: 4
+Hearts Offers:
+  Bundle ID: SL AD - 1 Heart · Store Tab ID: RESOURCES_TAB
+  Bundle ID: Heart Bundle 2 - SL · Store Tab ID: RESOURCES_TAB
+Ad Boost Phase Timer Percent Reduction: 100
+Ad Mon Pot Unlock Costs: Ad: ZenGardenPlantSeedAdId
+Refresh At Seconds: 61200 (17h)
+Initial Pot State:
+  Planted › Plant Alias: peashooter · Ready To Harvest: Yes
+  Planted › Plant Alias: wallnut · Ready To Harvest: Yes
+  Planted › Plant Alias: sunflower
+  Planted › Plant Alias: bambooshoots
+
+Interaction To Costs Mapping (6)
+================================
+
+  Interaction To Costs Mapping 1
+  ------------------------------
+    Interaction Type: Fertilize
+
+  Interaction To Costs Mapping 2
+  ------------------------------
+    Interaction Type: Bug Spray
+    Item Costs: Bug Spray x1
+    Use In Game: Yes
+
+  Interaction To Costs Mapping 3
+  ------------------------------
+    Interaction Type: Power
+    Item Costs: Power x1
+    Use In Game: Yes
+
+  Interaction To Costs Mapping 4
+  ------------------------------
+    Interaction Type: Play Music
+
+  Interaction To Costs Mapping 5
+  ------------------------------
+    Interaction Type: Water
+    Item Costs: Water x1
+    Use In Game: Yes
+
+  Interaction To Costs Mapping 6
+  ------------------------------
+    Interaction Type: Bees

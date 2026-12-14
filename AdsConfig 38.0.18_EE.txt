@@ -1,0 +1,611 @@
+AdsConfig
+=========
+
+Suppression Data: Is Enabled: Yes
+
+Ad Definitions (59)
+===================
+
+  Ad Definition 1
+  ---------------
+    Ad ID: Landing
+    Is Enabled: Yes
+    Suppression Rule 1:
+      Rule ID: AccountCreation
+      Is Enabled: Yes
+      Tracked Attribute: days_since_account_creation
+      Target Int: 3
+    Suppression Rule 2:
+      Rule ID: BattlesWonMultiple
+      Is Enabled: Yes
+      Tracked Attribute: num_battles_won
+      Target Int: 3
+      Suppression Rule Operator: Multiple Of
+    Suppression Rule 3:
+      Rule ID: BattlesWonGreaterThan
+      Is Enabled: Yes
+      Tracked Attribute: num_battles_won
+      Target Int: 3
+    Suppression Rule 4:
+      Rule ID: LastInterstitialAd
+      Is Enabled: Yes
+      Tracked Attribute: minutes_since_last_interstitial_ad
+      Target Int: 30
+    Suppression Rule 5:
+      Rule ID: ValidCountry
+      Tracked Attribute: current_country
+      Target Int: 0
+      Suppression Rule Operator: Not String Match
+    Suppression Rule 6:
+      Rule ID: LargestPurchaseInLast30Days
+      Is Enabled: Yes
+      Tracked Attribute: value_of_largest_iap_purchase_within_last_30_days
+      Target Int: 999
+      Suppression Rule Operator: Less Than
+    Suppression Rule 7:
+      Rule ID: TodaySessionTime
+      Is Enabled: Yes
+      Tracked Attribute: session_time_today_in_seconds
+      Target Int: 300
+    Suppression Rule 8:
+      Rule ID: PlayerHasAdFreeCard
+      Is Enabled: Yes
+      Tracked Attribute: player_has_ad_free_card
+      Target Int: 1
+    Watch Cap: 1
+
+  Ad Definition 2
+  ---------------
+    Ad ID: EndCombatCoinMultiplier
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: reward_multiplier
+    Custom Reward Data: coins,modifier=multiplier,value=2.0
+    Suppression Rule 1:
+      Rule ID: BattlesWonGreaterThan
+      Is Enabled: Yes
+      Tracked Attribute: num_battles_won
+      Target Int: 10
+    Suppression Rule 2:
+      Rule ID: LastEndCombatCoinMultiplierAd
+      Is Enabled: Yes
+      Tracked Attribute: minutes_since_last_end_combat_coins_multiplier
+      Target Int: 60
+    Suppression Rule 3:
+      Rule ID: ValidCountry
+      Tracked Attribute: current_country
+      Target Int: 0
+      Suppression Rule Operator: Not String Match
+    Suppression Rule 4:
+      Rule ID: LargestPurchaseInLast30Days
+      Tracked Attribute: value_of_largest_iap_purchase_within_last_30_days
+      Target Int: 999
+      Suppression Rule Operator: Less Than
+    Watch Cap: 1
+
+  Ad Definition 3
+  ---------------
+    Ad ID: TestCoinReward
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: coins
+    Reward Amount: 10
+    Custom Reward Data: test_string_to_see_where_this_goes
+    Watch Cap: 1
+
+  Ad Definition 4
+  ---------------
+    Ad ID: RequestedDailyMeterAdId
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: daily_meter_extra_slot
+    Custom Reward Data: amount=1
+    Is Rewarded Instantly: Yes
+    Watch Cap: 1
+
+  Ad Definition 5
+  ---------------
+    Ad ID: ZenGardenPlantSeedAdId
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: zen_garden_pot_ad
+
+  Ad Definition 6
+  ---------------
+    Ad ID: ZenGardenBoostPhaseTimerAdId
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: zen_garden_boost_phase_timer
+    Watch Cap: 3
+
+  Ad Definition 7
+  ---------------
+    Ad ID: TestAdWithCustomReward
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: coins
+    Custom Reward Data: amount=100
+    Suppression Rule:
+      Rule ID: ZenGardenPlantSeedAdId
+      Is Enabled: Yes
+      Tracked Attribute: zengarden_planting_ads_watched
+      Target Int: 20
+      Operator: Less Than
+    Is Rewarded Instantly: Yes
+    Watch Cap: 1
+
+  Ad Definition 8
+  ---------------
+    Ad ID: AcceptanceTestCoinReward
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: coins
+    Custom Reward Data: amount=100
+    Suppression Rule:
+      Rule ID: ZenGardenPlantSeedAdId
+      Is Enabled: Yes
+      Tracked Attribute: zengarden_planting_ads_watched
+      Target Int: 20
+      Operator: Less Than
+    Watch Cap: 1
+
+  Ad Definition 9
+  ---------------
+    Ad ID: AcceptanceTestDefaultRequestBody
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: coins
+    Custom Reward Data: amount=100
+    Suppression Rule:
+      Rule ID: ZenGardenPlantSeedAdId
+      Is Enabled: Yes
+      Tracked Attribute: zengarden_planting_ads_watched
+      Target Int: 20
+      Operator: Less Than
+    Watch Cap: 1
+
+  Ad Definition 10
+  ----------------
+    Ad ID: AcceptanceTestFailedCombatFreeBlover
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: blover
+    Suppression Rule:
+      Rule ID: ZenGardenPlantSeedAdId
+      Is Enabled: Yes
+      Tracked Attribute: zengarden_planting_ads_watched
+      Target Int: 20
+      Operator: Less Than
+    Is Rewarded Instantly: Yes
+    Watch Cap: 1
+
+  Ad Definition 11
+  ----------------
+    Ad ID: AcceptanceTestZenGardenPotUnlock
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: zen_garden_pot_ad
+    Suppression Rule:
+      Rule ID: ZenGardenPlantSeedAdId
+      Is Enabled: Yes
+      Tracked Attribute: zengarden_planting_ads_watched
+      Target Int: 20
+      Operator: Less Than
+    Is Rewarded Instantly: Yes
+    Watch Cap: 1
+
+  Ad Definition 12
+  ----------------
+    Ad ID: AcceptanceTestZenGardenBoostPhaseTimer
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: zen_garden_boost_phase_timer
+    Suppression Rule:
+      Rule ID: ZenGardenPlantSeedAdId
+      Is Enabled: Yes
+      Tracked Attribute: zengarden_planting_ads_watched
+      Target Int: 20
+      Operator: Less Than
+    Is Rewarded Instantly: Yes
+    Watch Cap: 1
+
+  Ad Definition 13
+  ----------------
+    Ad ID: AcceptanceTestDailyMeterAdsWatched
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: daily_meter
+    Custom Reward Data: bonus_score=0,ads_watched=1
+    Suppression Rule:
+      Rule ID: ZenGardenPlantSeedAdId
+      Is Enabled: Yes
+      Tracked Attribute: zengarden_planting_ads_watched
+      Target Int: 20
+      Operator: Less Than
+    Is Rewarded Instantly: Yes
+    Watch Cap: 1
+
+  Ad Definition 14
+  ----------------
+    Ad ID: ForYouTabAdBundle
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+    Watch Cap: 999
+
+  Ad Definition 15
+  ----------------
+    Ad ID: SpecialOffersTabAdBundle
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+    Watch Cap: 999
+
+  Ad Definition 16
+  ----------------
+    Ad ID: BattlePassTabAdBundle
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+    Watch Cap: 999
+
+  Ad Definition 17
+  ----------------
+    Ad ID: EventsTabAdBundle
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+    Watch Cap: 999
+
+  Ad Definition 18
+  ----------------
+    Ad ID: CosmeticsTabAdBundle
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+    Watch Cap: 999
+
+  Ad Definition 19
+  ----------------
+    Ad ID: ResourcesTabAdBundle
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+    Watch Cap: 999
+
+  Ad Definition 20
+  ----------------
+    Ad ID: AdFreeTabAdBundle
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+    Watch Cap: 999
+
+  Ad Definition 21
+  ----------------
+    Ad ID: ResourceRVA1
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 22
+  ----------------
+    Ad ID: SpecialOfferRVA1
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 23
+  ----------------
+    Ad ID: GemsRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 24
+  ----------------
+    Ad ID: XPRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 25
+  ----------------
+    Ad ID: CoinsRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 26
+  ----------------
+    Ad ID: UBW1MONRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 27
+  ----------------
+    Ad ID: UBW1TUERVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 28
+  ----------------
+    Ad ID: UBW1WEDRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 29
+  ----------------
+    Ad ID: UBW1THURVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 30
+  ----------------
+    Ad ID: UBW1FRIRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 31
+  ----------------
+    Ad ID: UBW1SATRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 32
+  ----------------
+    Ad ID: UBW1SUNRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 33
+  ----------------
+    Ad ID: UBW2MONRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 34
+  ----------------
+    Ad ID: UBW2TUERVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 35
+  ----------------
+    Ad ID: UBW2WEDRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 36
+  ----------------
+    Ad ID: UBW2THURVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 37
+  ----------------
+    Ad ID: UBW2FRIRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 38
+  ----------------
+    Ad ID: UBW2SATRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 39
+  ----------------
+    Ad ID: UBW2SUNRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 40
+  ----------------
+    Ad ID: OJERVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 41
+  ----------------
+    Ad ID: HeartsRVA
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: store_bundle
+
+  Ad Definition 42
+  ----------------
+    Ad ID: EndCombatXPMultiplier
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: reward_multiplier
+    Custom Reward Data: UniversalPlantXp,modifier=multiplier,value=2.0
+    Suppression Rule:
+      Rule ID: LastEndCombatCoinMultiplierAd
+      Is Enabled: Yes
+      Tracked Attribute: minutes_since_last_end_combat_coins_multiplier
+      Target Int: 60
+
+  Ad Definition 43
+  ----------------
+    Ad ID: EndCombatCoinAndXPMultiplier
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: reward_multiplier
+    Custom Reward Data: coins,modifier=multiplier,value=2.0;UniversalPlantXp,modifier=multiplier,value=2.0
+    Suppression Rule:
+      Rule ID: LastEndCombatCoinMultiplierAd
+      Is Enabled: Yes
+      Tracked Attribute: minutes_since_last_end_combat_coins_multiplier
+      Target Int: 60
+    Is Rewarded Instantly: Yes
+
+  Ad Definition 44
+  ----------------
+    Ad ID: StoreAdOfferCoins
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: coins
+    Custom Reward Data: amount=100
+    Suppression Rule:
+      Rule ID: LastStoreOfferAdCoins
+      Is Enabled: Yes
+      Tracked Attribute: minutes_since_last_store_offer_ad_coins
+      Target Int: 60
+    Is Rewarded Instantly: Yes
+
+  Ad Definition 45
+  ----------------
+    Ad ID: OddJobMicrogameRewardMultiplier
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: reward_multiplier
+    Custom Reward Data: coins,modifier=multiplier,value=2.0
+    Suppression Rule:
+      Rule ID: LastOddJobRewardMultiplier
+      Is Enabled: Yes
+      Tracked Attribute: minutes_since_last_oddjob_microgame_reward_multiplier
+      Target Int: 60
+    Is Rewarded Instantly: Yes
+
+  Ad Definition 46
+  ----------------
+    Ad ID: LossAversionUtilityBoost
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: ephemeral
+    Custom Reward Data: type=LOSS_AVERSION_SUNS_AND_MO
+    Suppression Rule:
+      Rule ID: LastLossAversionUtilityBoostAdRuleId
+      Is Enabled: Yes
+      Tracked Attribute: num_battles_played
+      Target Int: 3
+      Operator: Multiple Of
+    Is Rewarded Instantly: Yes
+
+  Ad Definition 47
+  ----------------
+    Ad ID: StoreAdOfferGems
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: coins
+    Custom Reward Data: amount=100
+    Suppression Rule:
+      Rule ID: LastStoreOfferAdGems
+      Is Enabled: Yes
+      Tracked Attribute: minutes_since_last_store_offer_ad_gems
+      Target Int: 60
+    Is Rewarded Instantly: Yes
+
+  Ad Definition 48
+  ----------------
+    Ad ID: BattlePassUnlockExtraTask
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: unlock_task_blocked_behind_ad
+    Suppression Rule:
+      Rule ID: LastBattlePassUnlockExtraTask
+      Is Enabled: Yes
+      Tracked Attribute: minutes_since_last_battle_pass_unlock_extra_task
+      Target Int: 60
+    Is Rewarded Instantly: Yes
+
+  Ad Definition 49
+  ----------------
+    Ad ID: OddJobMicroGameEnergy
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: micro_game_energy
+    Custom Reward Data: amount=100
+    Suppression Rule:
+      Rule ID: LastOddJobMicroGameEnergy
+      Is Enabled: Yes
+      Tracked Attribute: minutes_since_last_odd_job_micro_game_energy
+      Target Int: 60
+    Is Rewarded Instantly: Yes
+
+  Ad Definition 50
+  ----------------
+    Ad ID: DynamicOfferWallHomescreenBadge
+    Is Enabled: Yes
+    Ad Type: Offer Wall
+
+  Ad Definition 51
+  ----------------
+    Ad ID: OfferWallMerchandizedInTheStore
+    Is Enabled: Yes
+    Ad Type: Offer Wall
+    Reward Type: store_bundle
+
+  Ad Definition 52
+  ----------------
+    Ad ID: CurrencyScreenOfferWall2x
+    Is Enabled: Yes
+    Ad Type: Offer Wall
+    Reward Type: store_bundle
+
+  Ad Definition 53
+  ----------------
+    Ad ID: InterstitialPopUpForOfferWall
+    Is Enabled: Yes
+    Ad Type: Offer Wall
+
+  Ad Definition 54
+  ----------------
+    Ad ID: DynamicOfferWallHomescreenBadge2X
+    Is Enabled: Yes
+    Ad Type: Offer Wall
+
+  Ad Definition 55
+  ----------------
+    Ad ID: OfferWallMerchandizedInTheStore2X
+    Is Enabled: Yes
+    Ad Type: Offer Wall
+
+  Ad Definition 56
+  ----------------
+    Ad ID: InterstitialPopUpForOfferWall2X
+    Is Enabled: Yes
+    Ad Type: Offer Wall
+
+  Ad Definition 57
+  ----------------
+    Ad ID: RandomRewardRV
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: random;
+    Custom Reward Data: pool_id=3,num_pulls=1;
+    Is Rewarded Instantly: Yes
+
+  Ad Definition 58
+  ----------------
+    Ad ID: GachaRewardRV
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: gacha;
+    Custom Reward Data: pool_id=1,num_pulls=5;
+    Is Rewarded Instantly: Yes
+
+  Ad Definition 59
+  ----------------
+    Ad ID: GachaMLARewardRV
+    Is Enabled: Yes
+    Ad Type: Rewarded Interstitial
+    Reward Type: gacha;
+    Custom Reward Data: pool_id=4,num_pulls=5;
+    Is Rewarded Instantly: Yes

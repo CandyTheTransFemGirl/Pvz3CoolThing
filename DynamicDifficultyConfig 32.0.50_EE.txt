@@ -1,0 +1,486 @@
+DynamicDifficultyConfig
+=======================
+
+Board Strength Formula Config: Expected Average Sun Generation Rate In Ms: 3000 (3s)
+Temporary Rating Loss Per Attempt Over Expected: 900
+New Player Par: 400
+
+Elo Formula Config
+==================
+  K Values: Minimum Number Of Battles: 1 · K Value: 55
+  Elo Range: Max: 3000
+
+Difficulty Tiers (9)
+====================
+
+  Difficulty Tier 1
+  -----------------
+    Difficulty Tier: 1
+    Value 1:
+      Player Tier: 1
+      Skill Rating Range: Max: 300
+      Objective Difficulty: 10000
+    Value 2:
+      Player Tier: 2
+      Skill Rating Range: Min: 300 · Max: 600
+      Objective Difficulty: 20985
+    Value 3:
+      Player Tier: 3
+      Skill Rating Range: Min: 600 · Max: 900
+      Objective Difficulty: 32876
+    Value 4:
+      Player Tier: 4
+      Skill Rating Range: Min: 900 · Max: 1200
+      Objective Difficulty: 45886
+    Value 5:
+      Player Tier: 5
+      Skill Rating Range: Min: 1200 · Max: 1500
+      Objective Difficulty: 60314
+    Value 6:
+      Player Tier: 6
+      Skill Rating Range: Min: 1500 · Max: 1800
+      Objective Difficulty: 76600
+    Value 7:
+      Player Tier: 7
+      Skill Rating Range: Min: 1800 · Max: 2100
+      Objective Difficulty: 95423
+    Value 8:
+      Player Tier: 8
+      Skill Rating Range: Min: 2100 · Max: 2400
+      Objective Difficulty: 117924
+    Value 9:
+      Player Tier: 9
+      Skill Rating Range: Min: 2400 · Max: 2700
+      Objective Difficulty: 146238
+    Value 10:
+      Player Tier: 10
+      Skill Rating Range: Min: 2700 · Max: 3000
+      Objective Difficulty: 185162
+    Value 11:
+      Player Tier: 11
+      Skill Rating Range: Min: 3000 · Max: 3300
+      Objective Difficulty: 250000
+
+  Difficulty Tier 2
+  -----------------
+    Difficulty Tier: 2
+    Value 1:
+      Player Tier: 1
+      Skill Rating Range: Max: 300
+      Objective Difficulty: 73867
+    Value 2:
+      Player Tier: 2
+      Skill Rating Range: Min: 300 · Max: 600
+      Objective Difficulty: 83442
+    Value 3:
+      Player Tier: 3
+      Skill Rating Range: Min: 600 · Max: 900
+      Objective Difficulty: 93805
+    Value 4:
+      Player Tier: 4
+      Skill Rating Range: Min: 900 · Max: 1200
+      Objective Difficulty: 105143
+    Value 5:
+      Player Tier: 5
+      Skill Rating Range: Min: 1200 · Max: 1500
+      Objective Difficulty: 117718
+    Value 6:
+      Player Tier: 6
+      Skill Rating Range: Min: 1500 · Max: 1800
+      Objective Difficulty: 131911
+    Value 7:
+      Player Tier: 7
+      Skill Rating Range: Min: 1800 · Max: 2100
+      Objective Difficulty: 148317
+    Value 8:
+      Player Tier: 8
+      Skill Rating Range: Min: 2100 · Max: 2400
+      Objective Difficulty: 167927
+    Value 9:
+      Player Tier: 9
+      Skill Rating Range: Min: 2400 · Max: 2700
+      Objective Difficulty: 192603
+    Value 10:
+      Player Tier: 10
+      Skill Rating Range: Min: 2700 · Max: 3000
+      Objective Difficulty: 226527
+    Value 11:
+      Player Tier: 11
+      Skill Rating Range: Min: 3000 · Max: 317500
+      Objective Difficulty: 283035
+
+  Difficulty Tier 3
+  -----------------
+    Difficulty Tier: 3
+    Value 1:
+      Player Tier: 1
+      Skill Rating Range: Max: 300
+      Objective Difficulty: 118750
+    Value 2:
+      Player Tier: 2
+      Skill Rating Range: Min: 300 · Max: 600
+      Objective Difficulty: 127332
+    Value 3:
+      Player Tier: 3
+      Skill Rating Range: Min: 600 · Max: 900
+      Objective Difficulty: 136622
+    Value 4:
+      Player Tier: 4
+      Skill Rating Range: Min: 900 · Max: 1200
+      Objective Difficulty: 146786
+    Value 5:
+      Player Tier: 5
+      Skill Rating Range: Min: 1200 · Max: 1500
+      Objective Difficulty: 158058
+    Value 6:
+      Player Tier: 6
+      Skill Rating Range: Min: 1500 · Max: 1800
+      Objective Difficulty: 170781
+    Value 7:
+      Player Tier: 7
+      Skill Rating Range: Min: 1800 · Max: 2100
+      Objective Difficulty: 185487
+    Value 8:
+      Player Tier: 8
+      Skill Rating Range: Min: 2100 · Max: 2400
+      Objective Difficulty: 203066
+    Value 9:
+      Player Tier: 9
+      Skill Rating Range: Min: 2400 · Max: 2700
+      Objective Difficulty: 225186
+    Value 10:
+      Player Tier: 10
+      Skill Rating Range: Min: 2700 · Max: 3000
+      Objective Difficulty: 255595
+    Value 11:
+      Player Tier: 11
+      Skill Rating Range: Min: 3000 · Max: 3300
+      Objective Difficulty: 306250
+
+  Difficulty Tier 4
+  -----------------
+    Difficulty Tier: 4
+    Expected Losses: 1
+    Value 1:
+      Player Tier: 1
+      Skill Rating Range: Max: 300
+      Objective Difficulty: 155860
+    Value 2:
+      Player Tier: 2
+      Skill Rating Range: Min: 300 · Max: 600
+      Objective Difficulty: 163622
+    Value 3:
+      Player Tier: 3
+      Skill Rating Range: Min: 600 · Max: 900
+      Objective Difficulty: 172024
+    Value 4:
+      Player Tier: 4
+      Skill Rating Range: Min: 900 · Max: 1200
+      Objective Difficulty: 181217
+    Value 5:
+      Player Tier: 5
+      Skill Rating Range: Min: 1200 · Max: 1500
+      Objective Difficulty: 191412
+    Value 6:
+      Player Tier: 6
+      Skill Rating Range: Min: 1500 · Max: 1800
+      Objective Difficulty: 202920
+    Value 7:
+      Player Tier: 7
+      Skill Rating Range: Min: 1800 · Max: 2100
+      Objective Difficulty: 216220
+    Value 8:
+      Player Tier: 8
+      Skill Rating Range: Min: 2100 · Max: 2400
+      Objective Difficulty: 232119
+    Value 9:
+      Player Tier: 9
+      Skill Rating Range: Min: 2400 · Max: 2700
+      Objective Difficulty: 252126
+    Value 10:
+      Player Tier: 10
+      Skill Rating Range: Min: 2700 · Max: 3000
+      Objective Difficulty: 279630
+    Value 11:
+      Player Tier: 11
+      Skill Rating Range: Min: 3000 · Max: 3300
+      Objective Difficulty: 325445
+
+  Difficulty Tier 5
+  -----------------
+    Difficulty Tier: 5
+    Expected Losses: 1
+    Value 1:
+      Player Tier: 1
+      Skill Rating Range: Max: 300
+      Objective Difficulty: 188711
+    Value 2:
+      Player Tier: 2
+      Skill Rating Range: Min: 300 · Max: 600
+      Objective Difficulty: 195747
+    Value 3:
+      Player Tier: 3
+      Skill Rating Range: Min: 600 · Max: 900
+      Objective Difficulty: 203363
+    Value 4:
+      Player Tier: 4
+      Skill Rating Range: Min: 900 · Max: 1200
+      Objective Difficulty: 211696
+    Value 5:
+      Player Tier: 5
+      Skill Rating Range: Min: 1200 · Max: 1500
+      Objective Difficulty: 220938
+    Value 6:
+      Player Tier: 6
+      Skill Rating Range: Min: 1500 · Max: 1800
+      Objective Difficulty: 231370
+    Value 7:
+      Player Tier: 7
+      Skill Rating Range: Min: 1800 · Max: 2100
+      Objective Difficulty: 243426
+    Value 8:
+      Player Tier: 8
+      Skill Rating Range: Min: 2100 · Max: 2400
+      Objective Difficulty: 257839
+    Value 9:
+      Player Tier: 9
+      Skill Rating Range: Min: 2400 · Max: 2700
+      Objective Difficulty: 275974
+    Value 10:
+      Player Tier: 10
+      Skill Rating Range: Min: 2700 · Max: 3000
+      Objective Difficulty: 300906
+    Value 11:
+      Player Tier: 11
+      Skill Rating Range: Min: 3000 · Max: 3300
+      Objective Difficulty: 342437
+
+  Difficulty Tier 6
+  -----------------
+    Difficulty Tier: 6
+    Expected Losses: 1
+    Value 1:
+      Player Tier: 1
+      Skill Rating Range: Max: 300
+      Objective Difficulty: 218867
+    Value 2:
+      Player Tier: 2
+      Skill Rating Range: Min: 300 · Max: 600
+      Objective Difficulty: 225237
+    Value 3:
+      Player Tier: 3
+      Skill Rating Range: Min: 600 · Max: 900
+      Objective Difficulty: 232133
+    Value 4:
+      Player Tier: 4
+      Skill Rating Range: Min: 900 · Max: 1200
+      Objective Difficulty: 239676
+    Value 5:
+      Player Tier: 5
+      Skill Rating Range: Min: 1200 · Max: 1500
+      Objective Difficulty: 248043
+    Value 6:
+      Player Tier: 6
+      Skill Rating Range: Min: 1500 · Max: 1800
+      Objective Difficulty: 257486
+    Value 7:
+      Player Tier: 7
+      Skill Rating Range: Min: 1800 · Max: 2100
+      Objective Difficulty: 268401
+    Value 8:
+      Player Tier: 8
+      Skill Rating Range: Min: 2100 · Max: 2400
+      Objective Difficulty: 281449
+    Value 9:
+      Player Tier: 9
+      Skill Rating Range: Min: 2400 · Max: 2700
+      Objective Difficulty: 297867
+    Value 10:
+      Player Tier: 10
+      Skill Rating Range: Min: 2700 · Max: 3000
+      Objective Difficulty: 320438
+    Value 11:
+      Player Tier: 11
+      Skill Rating Range: Min: 3000 · Max: 3300
+      Objective Difficulty: 358035
+
+  Difficulty Tier 7
+  -----------------
+    Difficulty Tier: 7
+    Expected Losses: 2
+    Value 1:
+      Player Tier: 1
+      Skill Rating Range: Max: 300
+      Objective Difficulty: 247165
+    Value 2:
+      Player Tier: 2
+      Skill Rating Range: Min: 300 · Max: 600
+      Objective Difficulty: 252910
+    Value 3:
+      Player Tier: 3
+      Skill Rating Range: Min: 600 · Max: 900
+      Objective Difficulty: 259128
+    Value 4:
+      Player Tier: 4
+      Skill Rating Range: Min: 900 · Max: 1200
+      Objective Difficulty: 265932
+    Value 5:
+      Player Tier: 5
+      Skill Rating Range: Min: 1200 · Max: 1500
+      Objective Difficulty: 273477
+    Value 6:
+      Player Tier: 6
+      Skill Rating Range: Min: 1500 · Max: 1800
+      Objective Difficulty: 281993
+    Value 7:
+      Player Tier: 7
+      Skill Rating Range: Min: 1800 · Max: 2100
+      Objective Difficulty: 291837
+    Value 8:
+      Player Tier: 8
+      Skill Rating Range: Min: 2100 · Max: 2400
+      Objective Difficulty: 303603
+    Value 9:
+      Player Tier: 9
+      Skill Rating Range: Min: 2400 · Max: 2700
+      Objective Difficulty: 318410
+    Value 10:
+      Player Tier: 10
+      Skill Rating Range: Min: 2700 · Max: 3000
+      Objective Difficulty: 338765
+    Value 11:
+      Player Tier: 11
+      Skill Rating Range: Min: 3000 · Max: 3300
+      Objective Difficulty: 372672
+
+  Difficulty Tier 8
+  -----------------
+    Difficulty Tier: 8
+    Expected Losses: 2
+    Value 1:
+      Player Tier: 1
+      Skill Rating Range: Max: 300
+      Objective Difficulty: 274102
+    Value 2:
+      Player Tier: 2
+      Skill Rating Range: Min: 300 · Max: 600
+      Objective Difficulty: 279252
+    Value 3:
+      Player Tier: 3
+      Skill Rating Range: Min: 600 · Max: 900
+      Objective Difficulty: 284826
+    Value 4:
+      Player Tier: 4
+      Skill Rating Range: Min: 900 · Max: 1200
+      Objective Difficulty: 290924
+    Value 5:
+      Player Tier: 5
+      Skill Rating Range: Min: 1200 · Max: 1500
+      Objective Difficulty: 297688
+    Value 6:
+      Player Tier: 6
+      Skill Rating Range: Min: 1500 · Max: 1800
+      Objective Difficulty: 305322
+    Value 7:
+      Player Tier: 7
+      Skill Rating Range: Min: 1800 · Max: 2100
+      Objective Difficulty: 314145
+    Value 8:
+      Player Tier: 8
+      Skill Rating Range: Min: 2100 · Max: 2400
+      Objective Difficulty: 324693
+    Value 9:
+      Player Tier: 9
+      Skill Rating Range: Min: 2400 · Max: 2700
+      Objective Difficulty: 337965
+    Value 10:
+      Player Tier: 10
+      Skill Rating Range: Min: 2700 · Max: 3000
+      Objective Difficulty: 356211
+    Value 11:
+      Player Tier: 11
+      Skill Rating Range: Min: 3000 · Max: 3300
+      Objective Difficulty: 386605
+
+  Difficulty Tier 9
+  -----------------
+    Difficulty Tier: 9
+    Expected Losses: 2
+    Value 1:
+      Player Tier: 1
+      Skill Rating Range: Max: 300
+      Objective Difficulty: 300000
+    Value 2:
+      Player Tier: 2
+      Skill Rating Range: Min: 300 · Max: 600
+      Objective Difficulty: 304577
+    Value 3:
+      Player Tier: 3
+      Skill Rating Range: Min: 600 · Max: 900
+      Objective Difficulty: 309532
+    Value 4:
+      Player Tier: 4
+      Skill Rating Range: Min: 900 · Max: 1200
+      Objective Difficulty: 314952
+    Value 5:
+      Player Tier: 5
+      Skill Rating Range: Min: 1200 · Max: 1500
+      Objective Difficulty: 320964
+    Value 6:
+      Player Tier: 6
+      Skill Rating Range: Min: 1500 · Max: 1800
+      Objective Difficulty: 327750
+    Value 7:
+      Player Tier: 7
+      Skill Rating Range: Min: 1800 · Max: 2100
+      Objective Difficulty: 335593
+    Value 8:
+      Player Tier: 8
+      Skill Rating Range: Min: 2100 · Max: 2400
+      Objective Difficulty: 344968
+    Value 9:
+      Player Tier: 9
+      Skill Rating Range: Min: 2400 · Max: 2700
+      Objective Difficulty: 356766
+    Value 10:
+      Player Tier: 10
+      Skill Rating Range: Min: 2700 · Max: 3000
+      Objective Difficulty: 372984
+    Value 11:
+      Player Tier: 11
+      Skill Rating Range: Min: 3000 · Max: 3300
+      Objective Difficulty: 400000
+
+Dynamic Difficulty V3 Parameters
+================================
+
+  Tiers (4)
+  ---------
+
+    Tier 1
+    --------
+      Attempt Over Expected: 1
+      Zombie Waves Delay Ms: 4000 (4s)
+      Between Wave Time Extension Ms: 2000 (2s)
+      Wave Duration Extension Ms: 4000 (4s)
+
+    Tier 2
+    --------
+      Attempt Over Expected: 2
+      Zombie Waves Delay Ms: 8000 (8s)
+      Between Wave Time Extension Ms: 4000 (4s)
+      Wave Duration Extension Ms: 8000 (8s)
+
+    Tier 3
+    --------
+      Attempt Over Expected: 3
+      Zombie Waves Delay Ms: 12000 (12s)
+      Between Wave Time Extension Ms: 6000 (6s)
+      Wave Duration Extension Ms: 12000 (12s)
+
+    Tier 4
+    --------
+      Attempt Over Expected: 4
+      Zombie Waves Delay Ms: 16000 (16s)
+      Between Wave Time Extension Ms: 8000 (8s)
+      Wave Duration Extension Ms: 16000 (16s)

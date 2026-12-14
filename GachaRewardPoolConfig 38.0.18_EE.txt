@@ -1,0 +1,299 @@
+GachaRewardPoolConfig
+=====================
+
+Gacha Pools (50)
+================
+
+  discodance_lb_mla_gacha
+  -----------------------
+    ID: 35
+    Alias: mla_gacha
+    Mla Gacha:
+      Bracket Pool Rewards:
+        Mla Bracket ID: mla_bracket_1 · Reward Pool ID: MLA Bracket 1 Box
+        Mla Bracket ID: mla_bracket_2 · Reward Pool ID: MLA Bracket 2 Box
+        Mla Bracket ID: mla_bracket_3 · Reward Pool ID: MLA Bracket 3 Box
+        Mla Bracket ID: mla_bracket_4 · Reward Pool ID: MLA Bracket 4 Box
+        Mla Bracket ID: mla_bracket_5 · Reward Pool ID: MLA Bracket 5 Box
+        Mla Bracket ID: mla_bracket_6 · Reward Pool ID: MLA Bracket 6 Box
+        Mla Bracket ID: mla_bracket_7 · Reward Pool ID: MLA Bracket 7 Box
+        Mla Bracket ID: mla_bracket_8 · Reward Pool ID: MLA Bracket 8 Box
+        Mla Bracket ID: mla_bracket_9 · Reward Pool ID: MLA Bracket 9 Box
+        Mla Bracket ID: mla_bracket_10 · Reward Pool ID: MLA Bracket 10 Box
+        Mla Bracket ID: mla_bracket_11 · Reward Pool ID: MLA Bracket 11 Box
+        Mla Bracket ID: mla_bracket_12 · Reward Pool ID: MLA Bracket 12 Box
+        Mla Bracket ID: mla_bracket_13 · Reward Pool ID: MLA Bracket 13 Box
+        Mla Bracket ID: mla_bracket_14 · Reward Pool ID: MLA Bracket 14 Box
+        Mla Bracket ID: mla_bracket_15 · Reward Pool ID: MLA Bracket 15 Box
+        Mla Bracket ID: mla_bracket_16 · Reward Pool ID: MLA Bracket 16 Box
+        Mla Bracket ID: mla_bracket_17 · Reward Pool ID: MLA Bracket 17 Box
+        Mla Bracket ID: mla_bracket_18 · Reward Pool ID: MLA Bracket 18 Box
+        Mla Bracket ID: mla_bracket_19 · Reward Pool ID: MLA Bracket 19 Box
+        Mla Bracket ID: mla_bracket_20 · Reward Pool ID: MLA Bracket 20 Box
+
+  featured_plant_cabbagevolt
+  --------------------------
+    ID: 37
+    Regular Gacha: Reward Pool ID: Featured Plant - CabbageVolt
+
+  featured_plant_frostroot
+  ------------------------
+    ID: 49
+    Regular Gacha: Reward Pool ID: Featured Plant - Frost Root
+
+  featured_plant_gatlingpea
+  -------------------------
+    ID: 34
+    Regular Gacha: Reward Pool ID: Featured Plant - Gatling Pea
+
+  featured_plant_keylyepie
+  ------------------------
+    ID: 50
+    Regular Gacha: Reward Pool ID: Featured Plant - Key Lye Pie
+
+  featured_plant_quillerqueen
+  ---------------------------
+    ID: 40
+    Regular Gacha: Reward Pool ID: Featured Plant - QuillerQueen
+
+  featured_plant_snowbellista
+  ---------------------------
+    ID: 41
+    Regular Gacha: Reward Pool ID: Featured Plant - SnowBellista
+
+  featured_plant_thunderchoy
+  --------------------------
+    ID: 44
+    Regular Gacha: Reward Pool ID: Featured Plant - Thunder Choy
+
+  featured_plant_tinglingpult
+  ---------------------------
+    ID: 36
+    Regular Gacha: Reward Pool ID: Featured Plant - Tingling-Pult
+
+  featured_plant_yuzookatree
+  --------------------------
+    ID: 51
+    Regular Gacha: Reward Pool ID: Featured Plant - Key Lye Pie
+
+  gems
+  --------
+    ID: 43
+    Regular Gacha: Reward Pool ID: Gem Table
+
+  meteorite
+  ---------
+    ID: 38
+    Regular Gacha: Reward Pool ID: Meteorite Table
+
+  mla_bracket_1_direct
+  --------------------
+    ID: 5
+    Regular Gacha: Reward Pool ID: MLA Bracket 1 Box
+
+  mla_bracket_2_direct
+  --------------------
+    ID: 15
+    Regular Gacha: Reward Pool ID: MLA Bracket 2 Box
+
+  mla_bracket_2_t2
+  ----------------
+    ID: 6
+    Regular Gacha: Reward Pool ID: MLA Bracket 2 T2 Box
+
+  mla_bracket_3_direct
+  --------------------
+    ID: 16
+    Regular Gacha: Reward Pool ID: MLA Bracket 3 Box
+
+  mla_bracket_3_t2
+  ----------------
+    ID: 7
+    Regular Gacha: Reward Pool ID: MLA Bracket 3 T2 Box
+
+  mla_bracket_4_direct
+  --------------------
+    ID: 17
+    Regular Gacha: Reward Pool ID: MLA Bracket 4 Box
+
+  mla_bracket_4_t2
+  ----------------
+    ID: 8
+    Regular Gacha: Reward Pool ID: MLA Bracket 4 T2 Box
+
+  mla_bracket_5_direct
+  --------------------
+    ID: 18
+    Regular Gacha: Reward Pool ID: MLA Bracket 5 Box
+
+  mla_bracket_5_t2
+  ----------------
+    ID: 9
+    Regular Gacha: Reward Pool ID: MLA Bracket 5 T2 Box
+
+  mla_bracket_6_direct
+  --------------------
+    ID: 19
+    Regular Gacha: Reward Pool ID: MLA Bracket 6 Box
+
+  mla_bracket_6_t2
+  ----------------
+    ID: 10
+    Regular Gacha: Reward Pool ID: MLA Bracket 6 T2 Box
+
+  mla_bracket_7_direct
+  --------------------
+    ID: 20
+    Regular Gacha: Reward Pool ID: MLA Bracket 7 Box
+
+  mla_bracket_7_t2
+  ----------------
+    ID: 11
+    Regular Gacha: Reward Pool ID: MLA Bracket 7 T2 Box
+
+  mla_bracket_8_direct
+  --------------------
+    ID: 21
+    Regular Gacha: Reward Pool ID: MLA Bracket 8 Box
+
+  mla_bracket_8_t2
+  ----------------
+    ID: 12
+    Regular Gacha: Reward Pool ID: MLA Bracket 8 T2 Box
+
+  mla_bracket_9_direct
+  --------------------
+    ID: 22
+    Regular Gacha: Reward Pool ID: MLA Bracket 9 Box
+
+  mla_bracket_9_t2
+  ----------------
+    ID: 13
+    Regular Gacha: Reward Pool ID: MLA Bracket 9 T2 Box
+
+  mla_bracket_10_direct
+  ---------------------
+    ID: 23
+    Regular Gacha: Reward Pool ID: MLA Bracket 10 Box
+
+  mla_bracket_10_t2
+  -----------------
+    ID: 14
+    Regular Gacha: Reward Pool ID: MLA Bracket 10 T2 Box
+
+  mla_bracket_11_direct
+  ---------------------
+    ID: 24
+    Regular Gacha: Reward Pool ID: MLA Bracket 11 Box
+
+  mla_bracket_12_direct
+  ---------------------
+    ID: 25
+    Regular Gacha: Reward Pool ID: MLA Bracket 12 Box
+
+  mla_bracket_13_direct
+  ---------------------
+    ID: 26
+    Regular Gacha: Reward Pool ID: MLA Bracket 13 Box
+
+  mla_bracket_14_direct
+  ---------------------
+    ID: 27
+    Regular Gacha: Reward Pool ID: MLA Bracket 14 Box
+
+  mla_bracket_15_direct
+  ---------------------
+    ID: 28
+    Regular Gacha: Reward Pool ID: MLA Bracket 15 Box
+
+  mla_bracket_16_direct
+  ---------------------
+    ID: 29
+    Regular Gacha: Reward Pool ID: MLA Bracket 16 Box
+
+  mla_bracket_17_direct
+  ---------------------
+    ID: 30
+    Regular Gacha: Reward Pool ID: MLA Bracket 17 Box
+
+  mla_bracket_18_direct
+  ---------------------
+    ID: 31
+    Regular Gacha: Reward Pool ID: MLA Bracket 18 Box
+
+  mla_bracket_19_direct
+  ---------------------
+    ID: 32
+    Regular Gacha: Reward Pool ID: MLA Bracket 19 Box
+
+  mla_bracket_20_direct
+  ---------------------
+    ID: 33
+    Regular Gacha: Reward Pool ID: MLA Bracket 20 Box
+
+  mla_gacha
+  ---------
+    ID: 4
+    Mla Gacha:
+      Bracket Pool Rewards:
+        Mla Bracket ID: mla_bracket_1 · Reward Pool ID: MLA Bracket 1 Box
+        Mla Bracket ID: mla_bracket_2 · Reward Pool ID: MLA Bracket 2 Box
+        Mla Bracket ID: mla_bracket_3 · Reward Pool ID: MLA Bracket 3 Box
+        Mla Bracket ID: mla_bracket_4 · Reward Pool ID: MLA Bracket 4 Box
+        Mla Bracket ID: mla_bracket_5 · Reward Pool ID: MLA Bracket 5 Box
+        Mla Bracket ID: mla_bracket_6 · Reward Pool ID: MLA Bracket 6 Box
+        Mla Bracket ID: mla_bracket_7 · Reward Pool ID: MLA Bracket 7 Box
+        Mla Bracket ID: mla_bracket_8 · Reward Pool ID: MLA Bracket 8 Box
+        Mla Bracket ID: mla_bracket_9 · Reward Pool ID: MLA Bracket 9 Box
+        Mla Bracket ID: mla_bracket_10 · Reward Pool ID: MLA Bracket 10 Box
+        Mla Bracket ID: mla_bracket_11 · Reward Pool ID: MLA Bracket 11 Box
+        Mla Bracket ID: mla_bracket_12 · Reward Pool ID: MLA Bracket 12 Box
+        Mla Bracket ID: mla_bracket_13 · Reward Pool ID: MLA Bracket 13 Box
+        Mla Bracket ID: mla_bracket_14 · Reward Pool ID: MLA Bracket 14 Box
+        Mla Bracket ID: mla_bracket_15 · Reward Pool ID: MLA Bracket 15 Box
+        Mla Bracket ID: mla_bracket_16 · Reward Pool ID: MLA Bracket 16 Box
+        Mla Bracket ID: mla_bracket_17 · Reward Pool ID: MLA Bracket 17 Box
+        Mla Bracket ID: mla_bracket_18 · Reward Pool ID: MLA Bracket 18 Box
+        Mla Bracket ID: mla_bracket_19 · Reward Pool ID: MLA Bracket 19 Box
+        Mla Bracket ID: mla_bracket_20 · Reward Pool ID: MLA Bracket 20 Box
+
+  MlaGachaTest
+  ------------
+    ID: 2
+    Mla Gacha:
+      Bracket Pool Rewards: Mla Bracket ID: mla_bracket_1 · Reward Pool ID: MlaGachaPoolTest
+
+  RegularGachaTest
+  ----------------
+    ID: 1
+    Regular Gacha: Reward Pool ID: RegularGachaPoolTest
+
+  rva_meteorite
+  -------------
+    ID: 45
+    Regular Gacha: Reward Pool ID: RVA Meteorite
+
+  rva_plantseed_tu2.5
+  -------------------
+    ID: 48
+    Regular Gacha: Reward Pool ID: RVA TU2.5 Plant Seed
+
+  rva_seeds_cu9
+  -------------
+    ID: 46
+    Regular Gacha: Reward Pool ID: RVA seeds CU9
+
+  SNF_plant_seed_gacha
+  --------------------
+    ID: 47
+    Regular Gacha: Reward Pool ID: SNF_plant_seed_gacha
+
+  utilityboosts
+  -------------
+    ID: 42
+    Regular Gacha: Reward Pool ID: Utility Boosts
+
+  wild_seed
+  ---------
+    ID: 39
+    Regular Gacha: Reward Pool ID: Wild Seed Table

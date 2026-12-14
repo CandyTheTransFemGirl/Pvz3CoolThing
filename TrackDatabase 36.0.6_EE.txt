@@ -1,0 +1,91 @@
+TrackDatabase
+=============
+
+Default Track ID: FTUE_FLC
+Out Of Content Track ID: OutOfContentTrack
+Default Ftue Version: 3.0
+Variant Ftue Versions: 3.0
+
+Tracks (3)
+==========
+
+  FTUE_FLC
+  --------
+    Track ID: 1724203929
+    Level 1:
+      Battle ID: M3FTUEA_Level0001
+      Override Level Number: 1
+      Should Override Level Number: Yes
+      Release Timestamp Seconds: 32400 (9h)
+      Bonus Payouts V2:
+        Conditions: First Time Win
+        Payouts:
+          Reward › Almanac entry unlock: Wall-nut
+          Reward › Almanac entry unlock: Tall-nut
+          Reward › Almanac entry unlock: Pea-nut Tier 2 Hybrid
+      Narrative Summary Loc ID: "A meteor crash-landed on Crazy Dave's lawn, and now it's merging plants together like some kinda genetic blender! No <i>wonder</i> Dr. Zomboss wants it so bad. Keep the zombie horde at bay while Crazy Dave unlocks the secrets of the space-rock..." (FTUE_CHAPTEXT_DEFAULT)
+      Disable Level Preview: Yes
+      Difficulty Rating: 150
+    Level 2:
+      Battle ID: M3FTUEA_Level0002
+      Override Level Number: 2
+      Should Override Level Number: Yes
+      Release Timestamp Seconds: 0
+      Bonus Payouts V2:
+        Conditions: First Time Win
+        Payouts:
+          Reward › Almanac entry unlock: Cabbage-Pult
+          Reward › Almanac entry unlock: Slaw-Slinger
+      Narrative Summary Loc ID: "A meteor crash-landed on Crazy Dave's lawn, and now it's merging plants together like some kinda genetic blender! No <i>wonder</i> Dr. Zomboss wants it so bad. Keep the zombie horde at bay while Crazy Dave unlocks the secrets of the space-rock..." (FTUE_CHAPTEXT_DEFAULT)
+      Disable Level Preview: Yes
+      Difficulty Rating: 150
+    Level 3:
+      Battle ID: M3FTUEC_Level0003
+      Override Level Number: 3
+      Should Override Level Number: Yes
+      Feature Unlock IDs: backgrounddownloads
+      Release Timestamp Seconds: 0
+      Bonus Payouts V2:
+        Conditions: First Time Win
+        Payouts: Reward › Almanac entry unlock: Sling Pea Tier 2 Hybrid
+      Narrative Summary Loc ID: "A meteor crash-landed on Crazy Dave's lawn, and now it's merging plants together like some kinda genetic blender! No <i>wonder</i> Dr. Zomboss wants it so bad. Keep the zombie horde at bay while Crazy Dave unlocks the secrets of the space-rock..." (FTUE_CHAPTEXT_DEFAULT)
+      Disable Level Preview: Yes
+      Difficulty Rating: 150
+    Level 4:
+      Battle ID: M3FTUEC_Level0004
+      Override Level Number: 4
+      Should Override Level Number: Yes
+      Feature Unlock IDs: avatarselection, townmap, events, regularbattlepass, shovel, plantselection, notifications, MicroGame, dailymeter, restartbattle
+      Release Timestamp Seconds: 0
+      Bonus Payouts V2:
+        Conditions: First Time Win
+        Payouts:
+          Reward › Almanac entry unlock: Potato Mine
+          Reward › Almanac entry unlock: Bamboo Shoots Tier 2 Hybrid
+      Narrative Summary Loc ID: "A meteor crash-landed on Crazy Dave's lawn, and now it's merging plants together like some kinda genetic blender! No <i>wonder</i> Dr. Zomboss wants it so bad. Keep the zombie horde at bay while Crazy Dave unlocks the secrets of the space-rock..." (FTUE_CHAPTEXT_DEFAULT)
+      Disable Level Preview: Yes
+      Difficulty Rating: 150
+    Asset Download Config V2: PopupFTUE
+      Blocking Download For Pre Combat Level Number: 99999
+      Blocking Download For Combat Level Number: 4
+
+  LiveTrack
+  ---------
+    Track ID: 370027512
+    Level 1:
+      Battle ID: LiveTrack_Level0001_Frontyard_18LevelFTUE
+      Override Level Number: 1
+      Should Override Level Number: Yes
+      Feature Unlock IDs: toastnotifications, shovel, townmap, plantselection
+      Disable Level Preview: Yes
+    Level 2–12:
+      Battle ID: LiveTrack_Level0001_Frontyard_18LevelFTUE
+      Override Level Number: 0
+      Feature Unlock IDs: toastnotifications, shovel, townmap, plantselection
+      Disable Level Preview: Yes
+
+  OutOfContentTrack
+  -----------------
+    Track ID: 603026101
+    Levels: Battle ID: Arc01_Issue_01_Level0001
+    Completion Handler: Reset Progress

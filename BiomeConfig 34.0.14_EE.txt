@@ -1,0 +1,9 @@
+BiomeConfig
+===========
+
+Biomes:
+  Biome ID: 1 · Alias: frontyard
+  Biome ID: 2 · Alias: volcano
+  Biome ID: 3 · Alias: campground
+  Biome ID: 4 · Alias: sewers
+  Biome ID: 1401144758 · Alias: snowy

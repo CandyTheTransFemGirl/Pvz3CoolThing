@@ -1,0 +1,50 @@
+EventHubConfig
+==============
+
+Event List V2:
+  Lookup Key: npqe_event · Is Highlighted: Yes · Event IDs: NPQE2_EVENT_HEADER
+  Lookup Key: sqe1_event · Event IDs: SQE1_EVENT_HEADER
+  Lookup Key: sqe2_event · Event IDs: SQE2_EVENT_HEADER
+  Lookup Key: sqe4_event · Event IDs: SQE4_EVENT_HEADER
+  Lookup Key: sqe5_event · Event IDs: SQE5_EVENT_HEADER
+  Lookup Key: Win_Streak_Run_1_Oct_16 · Event IDs: TU2 Win Streak Run 1 Oct 16 (LB)
+  Lookup Key: Win_Streak_Run_2_Oct_18 · Event IDs: TU2 Win Streak Run 2 Oct 18 (LB)
+  Lookup Key: Win_Streak_Run_3_Oct_21 · Event IDs: TU2 Win Streak Run 3 Oct 21 (LB)
+  Lookup Key: Win_Streak_Run_4_Oct_23 · Event IDs: TU2 Win Streak Run 4 Oct 23 (LB)
+  Lookup Key: Win_Streak_Run_5_Oct_25 · Event IDs: TU2 Win Streak Run 5 Oct 25 (LB)
+  Lookup Key: Win_Streak_Run_1_Oct_28 · Event IDs: Win Streak Run 1 - Oct 28 (LB) - Rerun
+  Lookup Key: Win_Streak_Run_2_Oct_30 · Event IDs: Win Streak Run 2 - Oct 30 (LB) - Rerun
+  Lookup Key: Win_Streak_Run_3_Nov_3 · Event IDs: Win Streak Run 3 - Nov 3 (LB) - Rerun
+  Lookup Key: Win_Streak_Run_4_Nov_6 · Event IDs: Win Streak Run 4 - Nov 6 (LB) - Rerun
+  Lookup Key: sqe6_event · Event IDs: SQE6_EVENT_HEADER
+  Lookup Key: TU2.5_SNF_Run_1 · Event IDs: TU2.5_SNF_Run_1
+  Lookup Key: TU2.5_SNF_Run_2 · Event IDs: TU2.5_SNF_Run_2
+  Lookup Key: TU2.5_SNF_Run_3 · Event IDs: TU2.5_SNF_Run_3
+  Lookup Key: TU2.5_SNF_Run_4 · Event IDs: TU2.5_SNF_Run_4
+  Lookup Key: TU2.5_SNF_Run_5 · Event IDs: TU2.5_SNF_Run_5
+  Lookup Key: TU2.5_SNF_Run_7_new · Event IDs: TU2.5_SNF_Run_7
+  Lookup Key: sqe7_event · Event IDs: SQE7_EVENT_HEADER
+  Lookup Key: sqe_cu6_event · Event IDs: SQE_CU6_EVENT_HEADER
+  Lookup Key: CU7_Win_Streak_Run_1_Nov_13 · Event IDs: CU7 Win Streak Run 1 Nov 13
+  Lookup Key: sqe_cu7_2_event · Event IDs: SQE_CU7_2_EVENT_HEADER
+  Lookup Key: sqe_cu7_1_event · Event IDs: SQE_CU7_1_EVENT_HEADER
+  Lookup Key: CU7_Win_Streak_Run_2_Nov_17 · Event IDs: CU7 Win Streak Run 2 Nov 17
+  Lookup Key: CU7_Win_Streak_Run_3_Nov_20 · Event IDs: CU7 Win Streak Run 3 Nov 20 - Rerun
+  Lookup Key: CU7_Win_Streak_Run_4_Nov_24 · Event IDs: CU7 Win Streak Run 4 Nov 24 - Rerun
+  Lookup Key: CardsOfChaos_Event1_TU25_Dev · Event IDs: CardsOfChaos_Event1_TU25_Dev
+  Lookup Key: CardsOfChaos_Event1_TU25_Initial · Event IDs: CardsOfChaos_Event1_TU25_Initial
+  Lookup Key: CardsOfChaos_Event1_TU25_Recurring · Event IDs: CardsOfChaos_Event1_TU25_Recurring
+  Lookup Key: TU2.5_SNF_Run_2_Rerun · Event IDs: TU2.5_SNF_Run_2_Rerun
+  Lookup Key: TU2.5_SNF_Run_3_Rerun · Event IDs: TU2.5_SNF_Run_3_Rerun
+  Lookup Key: sqe_cu8_1_event · Event IDs: SQE_CU8_1_EVENT_HEADER
+  Lookup Key: CU8_Win_Streak_Run_1_Nov_27 · Event IDs: CU8 Win Streak Run 1 Nov 27 - Rerun
+  Lookup Key: CU8_Win_Streak_Run_2_Dec_1 · Event IDs: CU8 Win Streak Run 2 Dec 1
+  Lookup Key: CU8_Win_Streak_Run_3_Dec_4 · Event IDs: CU8 Win Streak Run 3 Dec 4
+  Lookup Key: CU8_Win_Streak_Run_4_Dec_8 · Event IDs: CU8 Win Streak Run 4 Dec 8 - Rerun
+  Lookup Key: sqe_cu8_2_event · Event IDs: SQE_CU8_2_EVENT_HEADER
+  Lookup Key: sqe_cu9_1_event · Event IDs: SQE_CU9_1_EVENT_HEADER
+  Lookup Key: sqe_cu9_2_event · Event IDs: SQE_CU9_2_EVENT_HEADER
+  Lookup Key: CU9_Win_Streak_Run_1_Dec_11 · Event IDs: CU9 Win Streak Run 1 Dec 11
+  Lookup Key: CU9_Win_Streak_Run_2_Dec_15 · Event IDs: CU9 Win Streak Run 2 Dec 15
+  Lookup Key: CU9_Win_Streak_Run_3_Dec_18 · Event IDs: CU9 Win Streak Run 3 Dec 18
+  Lookup Key: CU9_Win_Streak_Run_4_Dec_22 · Event IDs: CU9 Win Streak Run 4 Dec 22

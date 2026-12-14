@@ -1,0 +1,13 @@
+LevelTypeDatabase
+=================
+
+Level Types:
+  ID: 2 · Name: Tutorial · Alias: Tutorial
+  ID: 3 · Name: Pre-Spawned · Alias: PreSpawned
+  ID: 4 · Name: Fixed Econ · Alias: FixedEcon
+  ID: 5 · Name: Sun Budget · Appears In Ui: Yes · Alias: SunBudget
+  ID: 6 · Name: Protect · Alias: Protect
+  ID: 7 · Name: Standard · Alias: Standard
+  ID: 8 · Name: Traps · Alias: Traps
+  ID: 9 · Name: Puzzle · Appears In Ui: Yes · Alias: Puzzle
+  ID: 10 · Name: Solar Storm · Appears In Ui: Yes · Alias: SolarStorm

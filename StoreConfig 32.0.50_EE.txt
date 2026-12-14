@@ -1,0 +1,77 @@
+StoreConfig
+===========
+
+Boost Offer Mappings:
+  Boost Unit ID: Cherry Bomb (Boost) · Offer ID: Packet of Cherry Bombs
+  Boost Unit ID: Chilly Pepper (Boost) · Offer ID: Packet of Chilly Peppers
+  Boost Unit ID: Jalapeño (Boost) · Offer ID: Packet of Jalapeños
+  Boost Unit ID: Sun (Boost) · Offer ID: Bag of Sunshine
+  Boost Unit ID: Rake (Boost) · Offer ID: Pile of Rakes
+  Boost Unit ID: Gumbot (Boost) · Offer ID: Crate of Gumbots
+Loss Aversion Offer ID: Loss Aversion
+Lives Refill Offer ID: Lives Refill
+
+Offers (9)
+==========
+
+  Bag of Sunshine
+  ---------------
+    ID: 830562612
+    Cost: 1200 Coins
+    Reward: Sun Power-Up x3
+    Description: Contains three Sun boosts. Sun boosts increase your starting Sun by 3.
+
+  Crate of Gumbots
+  ----------------
+    ID: 2054999343
+    Cost: 1200 Coins
+    Reward: Gumbot Power-Up x3
+    Description: Contains three Gumbot boosts. Gumbots damage all zombies on screen.
+
+  Lives Refill
+  ------------
+    ID: 885088659
+    Cost: 900 Coins
+    Reward: Lives Refill
+    Description: Refill lives to max
+
+  Loss Aversion
+  -------------
+    ID: 1594244596
+    Cost: 900 Coins
+    Description: Use Loss Aversion
+
+  Packet of Cherry Bombs
+  ----------------------
+    ID: 335898689
+    Cost: 2400 Coins
+    Reward: Cherry Bomb Power-Up x3
+    Description: Contains three Cherry Bomb boosts. Cherry Bomb destroys all zombies in a 3x3 area.
+
+  Packet of Chilly Peppers
+  ------------------------
+    ID: 243050590
+    Cost: 1800 Coins
+    Reward: Chilly Pepper Power-Up x3
+    Description: Contains three Chilly Pepper boosts. Chilly Pepper freezes all zombies in a column.
+
+  Packet of Jalapeños
+  -------------------
+    ID: 1033793755
+    Cost: 3800 Coins
+    Reward: Jalapeño Power-Up x3
+    Description: Contains three Jalapeño boosts. Jalapeño destroys all zombies in a row.
+
+  Pile of Rakes
+  -------------
+    ID: 1922971262
+    Cost: 1200 Coins
+    Reward: Rake Power-Up x3
+    Description: Contains three Rake boosts. Rakes destroy one zombie at the start of the level.
+
+  Test Lives Refill
+  -----------------
+    ID: 885088660
+    Cost: 450 Coins
+    Reward: Lives Refill
+    Description: Refill lives to max

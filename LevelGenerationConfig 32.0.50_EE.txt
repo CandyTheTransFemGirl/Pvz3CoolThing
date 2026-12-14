@@ -1,0 +1,28 @@
+LevelGenerationConfig
+=====================
+
+First Wave Start Ms: 1000 (1s)
+Flag Wave Lead In Time Ms: 10000 (10s)
+Flag Wave Lead Out Time Ms: 10000 (10s)
+Wave Duration Ms: 16000 (16s)
+Flag Wave Duration Ms: 16000 (16s)
+Cascade Fire Wave Offset Ms: 30000 (30s)
+Num Levels To Avoid Reuse: 15
+
+Trick Spawn Configs (3)
+=======================
+
+  Trick Spawn Config 1
+  --------------------
+    Unit ID: Trick - Volcanic Blast (Full) (Unit)
+    Spawn Rule: Each Wave › Spawn Time Offset Ms Min: -5000 · Spawn Time Offset Ms Max: 5000
+
+  Trick Spawn Config 2
+  --------------------
+    Unit ID: 102484169
+    Spawn Rule: After Target Ms › Spawn Time Ms: 2000 (2s)
+
+  Trick Spawn Config 3
+  --------------------
+    Unit ID: 28078496
+    Spawn Rule: Every Target Ms › Spawn Time Ms: 40000 (40s)

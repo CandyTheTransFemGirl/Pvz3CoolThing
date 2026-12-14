@@ -1,0 +1,11 @@
+ItemPreviewConfig
+=================
+
+Item Previews:
+  Unlocked At Level: 6 · Start Showing At Level: 5 · Category: Plant · Alias: grapesofwrath
+  Unlocked At Level: 7 · Start Showing At Level: 6 · Category: Feature · Alias: combatboosts
+  Unlocked At Level: 23 · Start Showing At Level: 20 · Category: Plant · Alias: squash
+  Unlocked At Level: 37 · Start Showing At Level: 32 · Category: Plant · Alias: lilypad
+  Unlocked At Level: 181 · Start Showing At Level: 176 · Category: Plant · Alias: sunshroom
+  Unlocked At Level: 241 · Start Showing At Level: 236 · Category: Plant · Alias: plantern
+  Unlocked At Level: 423 · Start Showing At Level: 418 · Category: Plant · Alias: puffshroom
