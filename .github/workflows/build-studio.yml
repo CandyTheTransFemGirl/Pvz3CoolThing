@@ -1,0 +1,52 @@
+name: Build Level Studio
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/build-studio.yml'
+      - 'index.html'
+      - 'js/studio.js'
+      - 'js/portraits.js'
+      - 'js/portrait-gallery.js'
+permissions:
+  contents: write
+concurrency:
+  group: build-studio
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Restore pinned ZIP library
+        run: |
+          npm pack jszip@3.10.1 --pack-destination /tmp
+          tar -xOzf /tmp/jszip-3.10.1.tgz package/dist/jszip.min.js > js/jszip.js
+      - name: Check syntax and script references
+        run: |
+          for f in js/*.js; do node --check "$f"; done
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          class Check(HTMLParser):
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == 'script' and 'src' in attrs:
+                      assert Path(attrs['src']).is_file(), attrs['src']
+          Check().feed(Path('index.html').read_text())
+          PY
+      - name: Replace interface preview and publish build files
+        run: |
+          cp index.html PvZ3_Level_Studio_Interface.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add js/jszip.js PvZ3_Level_Studio_Interface.html
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Build Level Studio and restore functional interface"
+          git pull --rebase origin main
+          git push origin HEAD:main
