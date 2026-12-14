@@ -291,12 +291,12 @@ const oldChooseLevel=chooseLevel;chooseLevel=function(m){strengthMatch=null;oldC
 // v0.8: WaveDatabase field 68 is the level's actual loaded zombie roster.
 let rosterChosen='';
 function loadedZombieFields(rec){return rec?.children?.filter(f=>f.num===68&&f.wire===2&&f.text!==null)||[]}
-function renderLoadedRoster(){const rec=currentWaveRecord(),area=$('rosterList');area.replaceChildren();const list=loadedZombieFields(rec);$('rosterStatus').textContent=rec?`${list.length} loaded zombie identifiers (field 68). Add/remove directly; duplicates are allowed.`:'Select a WaveDatabase level.';
+function renderLoadedRoster(){const rec=currentWaveRecord(),area=$('rosterList');area.replaceChildren();const list=loadedZombieFields(rec);$('rosterStatus').textContent=rec?`${list.length} dynamic zombie pool identifiers (field 68). Add/remove directly; duplicates are allowed.`:'Select a WaveDatabase level.';
  for(const f of list){const row=document.createElement('div');row.className='catalogItem';row.style.display='flex';row.style.alignItems='center';row.style.justifyContent='space-between';row.style.gap='8px';const name=document.createElement('span');name.textContent=shown(f.text);addPortrait(name,f.text,'zombies');const del=document.createElement('button');del.type='button';del.textContent='Remove';del.onclick=()=>{rec.children.splice(rec.children.indexOf(f),1);rec.changed=true;updateDirty();renderLoadedRoster();renderEasy()};row.append(name,del);area.append(row)}
  const plants=$('rosterPlants');plants.replaceChildren();for(const name of gameCatalog.plants){const item=document.createElement('div');item.className='catalogItem';item.textContent=shown(name);addPortrait(item,name,'plants');plants.append(item)}
 }
 $('rosterPick').onclick=()=>{catalogPurpose='roster';pickerCallback=name=>{rosterChosen=name;$('rosterChosen').textContent='Selected: '+name};openCatalog('zombies');if(!gameCatalog.zombies.length)$('catalogResults').textContent='No zombie catalog entries found. Re-import the original config ZIP.';};
-$('rosterAdd').onclick=()=>{const rec=currentWaveRecord();if(!rec)return alert('Choose a WaveDatabase level.');if(releaseLocked(rosterChosen)||!gameCatalog.zombies.includes(rosterChosen))return alert('Choose a zombie from the vanilla catalog first.');rec.children.push(makeField(68,2,rosterChosen));rec.changed=true;updateDirty();renderLoadedRoster();renderEasy();$('rosterStatus').textContent='Added '+rosterChosen+' to loaded zombie field 68. Export ZIP to save.'};
+$('rosterAdd').onclick=()=>{const rec=currentWaveRecord();if(!rec)return alert('Choose a WaveDatabase level.');if(releaseLocked(rosterChosen)||!gameCatalog.zombies.includes(rosterChosen))return alert('Choose a zombie from the vanilla catalog first.');rec.children.push(makeField(68,2,rosterChosen));rec.changed=true;updateDirty();renderLoadedRoster();renderEasy();$('rosterStatus').textContent='Added '+rosterChosen+' to dynamic zombie pool field 68. Export ZIP to save.'};
 $('rosterReload').onclick=renderLoadedRoster;
 $('rosterAll').onclick=()=>{
  const rec=currentWaveRecord();
@@ -531,3 +531,57 @@ $('czCreate').onclick=async()=>{
 const czPriorImport=$('zipInput').onchange;
 $('zipInput').onchange=async function(e){await czPriorImport.call(this,e);if(zip)try{await czPopulate()}catch(err){$('czStatus').textContent='Template loading failed: '+err.message}};
 $('retryImport').onclick=()=>{const input=$('zipInput');if(!input.files.length){fail('Choose a ZIP first.');return}input.onchange({target:input})};
+
+/* TU2.5 battle controls: field numbers cross-checked with Explorer APK schema and stock WaveDatabase records. */
+const verifiedMechanics=[[1,'Water'],[2,'Night'],[3,'Fog'],[4,'Rain'],[5,'BarrenSoil'],[6,'WaterSurge'],[7,'Elevation'],[8,'LightningStrikes'],[9,'Gravestones'],[10,'SolarStorm'],[11,'SaganakiBlasts'],[12,'Light'],[13,'DarkTile'],[14,'Cheese'],[15,'Burrata'],[16,'ZombieHorde_frontyard'],[17,'ZombieHorde_campground'],[18,'ZombieHorde_volcano'],[19,'ZombieHorde_sewers'],[20,'ZombieHorde_snowy'],[21,'gravestonespawner'],[22,'AcidRain'],[23,'ZombieHorde_duckytube'],[24,'ZombieHorde_swinging'],[25,'CheesyMeteor'],[62810778,'SlimyRain'],[102939745,'SnowStorm'],[170390551,'Cloudy'],[1328254300,'HeatWave'],[1368075324,'CheeseTile'],[2076096206,'SlimeBarrel']];
+const vbPairs=[[22,23,'Starting sun',0,2147483647,500],[24,25,'First falling sun delay (ms)',0,2147483647,15000],[44,45,'Falling sun interval (ms)',0,2147483647,6000],[46,47,'Plant cooldown (%)',0,2147483647,100],[54,55,'Maximum team size',1,99,5],[73,74,'Free lily pad / log count',0,2147483647,0]];
+const vbSingles=[[5,'Lawn mower charges',0,2147483647],[13,'Target perceived difficulty',0,2147483647],[31,'Disable falling sun',0,1],[66,'Override mechanic sort order',0,1]];
+function vbGet(rec,n){return rec.children.find(f=>f.num===n&&f.wire===0)}
+function vbReplace(rec,n,fs){const i=rec.children.findIndex(f=>f.num===n);rec.children=rec.children.filter(f=>f.num!==n);rec.children.splice(i<0?rec.children.length:i,0,...fs);rec.changed=true}
+function vbMessage(n,fields){const f=makeField(n,2,'');f.children=fields;f.text=null;return f}
+function vbList(rec,n){return rec.children.filter(f=>f.num===n&&f.wire===2).map(f=>f.text===null?td.decode(f.value):f.text)}
+function vbKeys(v){return [...new Set(v.split(/[\s,]+/).map(s=>s.trim()).filter(Boolean))]}
+function vbInt(v,min,max){if(!/^\d+$/.test(String(v))||!Number.isSafeInteger(Number(v))||Number(v)<min||Number(v)>max)throw Error('Invalid integer: '+v+' (expected '+min+'–'+max+')');return Number(v)}
+function vbReadOverrides(rec,n){return rec.children.filter(f=>f.num===n&&f.wire===2).map(f=>{const c=f.children||parse(f.value);const k=c.find(x=>x.num===1&&x.wire===2);if(!k)throw Error('Unrecognized plant override; use raw editor');return (k.text??td.decode(k.value))+':'+String(c.find(x=>x.num===2&&x.wire===0)?.value??0n)}).join('\n')}
+function vbParseOverrides(v,n){const seen=new Set();return v.split(/\n/).filter(x=>x.trim()).map(line=>{const m=/^([a-zA-Z0-9_]+)\s*:\s*(\d+)\s*$/.exec(line.trim());if(!m)throw Error('Expected plantkey:value: '+line);if(seen.has(m[1]))throw Error('Duplicate plant '+m[1]);seen.add(m[1]);return vbMessage(n,[fieldText(1,m[1]),fieldVar(2,vbInt(m[2],n===63?0:1,n===63?1:10))])})}
+function vbNode(tag,txt){const el=document.createElement(tag);if(txt!==undefined)el.textContent=txt;return el}
+function vbBuild(){
+ const panel=vbNode('section');panel.id='verifiedBattlePanel';panel.append(vbNode('h3','TU2.5 battle settings'),vbNode('p','Edit actual WaveDatabase fields. Schema-confirmed; new combinations need in-game testing. Mechanics describe the preview; actual hazards may also require generation tags or placements.'));
+ const status=vbNode('div','Select a battle.');status.className='status';panel.append(status);
+ const form=vbNode('div');panel.append(form);
+ function input(label,id,type='text'){const l=vbNode('label',label),e=vbNode('input');e.id=id;e.type=type;l.append(e);form.append(l);return e}
+ function area(label,id){const l=vbNode('label',label),e=vbNode('textarea');e.id=id;e.rows=3;l.append(e);form.append(l);return e}
+ for(const [a,b,label,min,max] of vbPairs){const c=input('Override '+label,'vb'+a,'checkbox');c.style.width='auto';const e=input(label,'vb'+b,'number');e.min=min;e.max=max}
+ for(const [n,label,min,max] of vbSingles){const e=input(label+' (blank = default)','vb'+n,'number');e.min=min;e.max=max}
+ area('Dynamic zombie pool — internal keys, one per line','vb68');area('Featured zombies — internal keys','vb69');area('Preview zombies — independent of spawn pool','vb70');input('Lawn mower lookup key','vb71');
+ const mechanicBox=vbNode('details');mechanicBox.append(vbNode('summary','All 31 board mechanics'));form.append(mechanicBox);for(const [id,name] of verifiedMechanics){const l=vbNode('label'),c=vbNode('input');c.type='checkbox';c.id='vbM'+id;c.style.width='auto';l.append(c,document.createTextNode(' '+name+' ('+id+')'));mechanicBox.append(l)}
+ area('Additional unknown mechanic IDs (preserved)','vbUnknown');area('Plant unlock overrides (key:1 unlocked, key:0 locked)','vb63');area('Plant level overrides (key:1–10)','vb64');
+ const b=vbNode('button','All catalog plants unlocked at level 10');b.type='button';b.onclick=()=>{const names=[...new Set(gameCatalog.plants)].filter(k=>/^[a-zA-Z0-9_]+$/.test(k)&&!releaseLocked(k));$('vb63').value=names.map(k=>k+':1').join('\n');$('vb64').value=names.map(k=>k+':10').join('\n');status.textContent='Prepared '+names.length+' catalog entries. Review before applying; some may be environmental or helper units.'};form.append(b);
+ const save=vbNode('button','Apply battle settings');save.type='button';form.append(save);
+ const reload=vbNode('button','Reload settings');reload.type='button';reload.onclick=vbRender;form.append(reload);
+ const target=$('rosterList');const section=target.closest('section')||target.parentElement;section.before(panel);
+ save.onclick=()=>{const rec=currentWaveRecord();if(!rec||rec!==vbRecord)return;try{const edits=new Map();const changed=id=>$(id).type==='checkbox'?$(id).checked!==vbSnapshot[id]:$(id).value!==vbSnapshot[id];
+ for(const [a,b,label,min,max] of vbPairs){if(!changed('vb'+a)&&!changed('vb'+b))continue;const enabled=$('vb'+a).checked;edits.set(a,enabled?[fieldVar(a,1)]:[]);edits.set(b,enabled?[fieldVar(b,vbInt($('vb'+b).value,min,max))]:[])}
+ for(const [n,label,min,max] of vbSingles)if(changed('vb'+n)){const v=$('vb'+n).value;edits.set(n,v===''?[]:[fieldVar(n,vbInt(v,min,max))])}
+ for(const n of [68,69,70])if(changed('vb'+n))edits.set(n,vbKeys($('vb'+n).value).map(k=>fieldText(n,k)));
+ if(changed('vb71'))edits.set(71,$('vb71').value.trim()?[fieldText(71,$('vb71').value.trim())]:[]);
+ if(changed('vbUnknown')||verifiedMechanics.some(([id])=>changed('vbM'+id))){const chosen=new Set(verifiedMechanics.filter(([id])=>$('vbM'+id).checked).map(([id])=>id).concat(vbKeys($('vbUnknown').value).map(x=>vbInt(x,0,2147483647))));const original=hordeIds(rec);const ids=[...original.filter(id=>chosen.delete(id)),...chosen];edits.set(35,ids.length?[makePacked(35,ids)]:[])}
+ for(const n of [63,64])if(changed('vb'+n))edits.set(n,vbParseOverrides($('vb'+n).value,n));
+ for(const [n,fs] of edits)vbReplace(rec,n,fs);updateDirty();render(rec.children);renderEasy();renderLawn();renderMechanics();renderLoadedRoster();renderWaveChoices();vbRender();status.textContent=edits.size+' field groups updated. Export ZIP to test in game.';
+ }catch(err){status.textContent='Not applied: '+err.message}};
+ panel.vbForm=form;panel.vbStatus=status;
+}
+let vbRecord=null,vbSnapshot={};
+function vbRender(){const panel=$('verifiedBattlePanel');if(!panel)return;const rec=currentWaveRecord();vbRecord=rec;panel.vbForm.hidden=!rec;if(!rec){panel.vbStatus.textContent='Select a WaveDatabase battle.';return}try{
+ for(const [a,b,label,min,max,def] of vbPairs){$('vb'+a).checked=!!Number(vbGet(rec,a)?.value||0);$('vb'+b).value=String(vbGet(rec,b)?.value??def)}
+ for(const [n] of vbSingles)$('vb'+n).value=String(vbGet(rec,n)?.value??'');
+ for(const n of [68,69,70])$('vb'+n).value=vbList(rec,n).join('\n');$('vb71').value=vbList(rec,71)[0]||'';
+ const ids=hordeIds(rec);for(const [id] of verifiedMechanics)$('vbM'+id).checked=ids.includes(id);$('vbUnknown').value=ids.filter(id=>!verifiedMechanics.some(([n])=>n===id)).join(', ');
+ for(const n of [63,64])$('vb'+n).value=vbReadOverrides(rec,n);
+ vbSnapshot={};for(const e of panel.querySelectorAll('input,textarea'))vbSnapshot[e.id]=e.type==='checkbox'?e.checked:e.value;
+ panel.vbStatus.textContent='Editing '+selected.label+'; unchanged fields are preserved.';
+ }catch(err){panel.vbForm.hidden=true;panel.vbStatus.textContent='Cannot decode settings: '+err.message}}
+vbBuild();
+const vbOldChoose=chooseLevel;chooseLevel=function(m){vbOldChoose(m);vbRender()};
+const vbOldLoad=loadDatabase;loadDatabase=async function(path){await vbOldLoad(path);vbRender()};
+vbRender();
