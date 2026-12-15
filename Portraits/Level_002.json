@@ -1,0 +1,1061 @@
+{
+  "__pvz3_snippet": {
+    "format": 1,
+    "type": "level",
+    "level": 2,
+    "generated_by": "level-builder.html",
+    "generated_at": "2026-12-14T21:56:15.762Z",
+    "leaks": false
+  },
+  "Battle": {
+    "LawnMowerCharges": 1,
+    "Name": "Silly 3 bosses",
+    "BoardVisualAlias": "frontyard_5x12",
+    "BaseTemplate": {
+      "number": 0,
+      "name": "Standard"
+    },
+    "BoardMechanicIds": [
+      16,
+      17,
+      13,
+      9
+    ],
+    "CascadeTokenDistributionOverride": {},
+    "LoadingScreensOverrides": {},
+    "DynamicWaveZombiePoolLookupKeys": [
+      "conehead",
+      "browncoat",
+      "buckethead",
+      "beachbrowncoat",
+      "beachconehead",
+      "beachbuckethead",
+      "hiker",
+      "hikerconehead",
+      "hikerbuckethead"
+    ],
+    "SpecialZombieLookupKeys": [
+      "buzzboxspawner",
+      "esgargot",
+      "shocktopus"
+    ],
+    "LawnMowerUnitLookupKey": "mo",
+    "Waves": [
+      {
+        "DynamicWaveV2": {
+          "DurationInMs": 1000,
+          "PerceivedDifficulty": 1
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 1500,
+          "DurationInMs": 16000,
+          "PerceivedDifficulty": 2
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 17500,
+          "DurationInMs": 16000,
+          "PerceivedDifficulty": 2
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 33500,
+          "DurationInMs": 16000,
+          "PerceivedDifficulty": 3
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 49500,
+          "DurationInMs": 16000,
+          "PerceivedDifficulty": 4
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 65500,
+          "DurationInMs": 16000,
+          "PerceivedDifficulty": 5
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 81500,
+          "DurationInMs": 16000,
+          "PerceivedDifficulty": 16,
+          "IsHugeWave": true
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 97500,
+          "DurationInMs": 16000,
+          "PerceivedDifficulty": 7
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 113500,
+          "DurationInMs": 16000,
+          "PerceivedDifficulty": 8
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 129500,
+          "DurationInMs": 16000,
+          "PerceivedDifficulty": 9
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 145500,
+          "DurationInMs": 16000,
+          "PerceivedDifficulty": 29,
+          "IsHugeWave": true
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 161500,
+          "DurationInMs": 16000,
+          "PerceivedDifficulty": 11
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 177500,
+          "DurationInMs": 16000,
+          "PerceivedDifficulty": 12
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 194500,
+          "DurationInMs": 16000,
+          "PerceivedDifficulty": 13
+        }
+      },
+      {
+        "DynamicWaveV2": {
+          "StartTimeInMs": 210500,
+          "DurationInMs": 20000,
+          "PerceivedDifficulty": 42,
+          "IsHugeWave": true
+        }
+      }
+    ],
+    "TargetPerceivedDifficulty": 1,
+    "HasMaxTeamSize": true,
+    "MaxTeamSize": 5,
+    "PlantUnlockOverrides": [
+      {
+        "LookUpKey": "arrowheads",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "bambooshoots",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "beatchoy",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "blockwood",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "bonkchoy",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "bopchoy",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "buzzchoy",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "cabbagepult",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "cabbagevolt",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "cabbarrage",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "catapulp",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "chainsawgrass",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "chucknut",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "coldslaw",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "dangerine",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "devastater",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "electricpeashooter",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "endurian",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "exploj",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "freezarsalad",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "gatlingpea",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "giantsunshroom",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "goldenyukon",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "gremonade",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "iceberglettuce",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "iceweed",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "juggernut",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "jumbrellaleaf",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "lightningreed",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "limebomb",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "lychee",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "manglekelp",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "masheddestruction",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "megasunshroom",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "nippycabbage",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "numbingcabbage",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "orangecrushroom",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "peagloo",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "peanut",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "peashooter",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "pineneedler",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "potatomine",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "prickerelweed",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "puffshroom",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "punkshocker",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "quillerqueen",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "quillshot",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "repeater",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "sawgrass",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "slawslinger",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "slingpea",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "snowconeifer",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "snowpea",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "solarpea",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "speargrass",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "spikeweed",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "strikehorn",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "sunflower",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "sunflowerseed",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "sunshroom",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "suntower",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "tallnut",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "tanglekelp",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "tanglepult",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "threepeanut",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "tinglingpult",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "twinsunflower",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "umbrellaleaf",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "wallnut",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "wintergreens",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "wranglekelp",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "zaptail",
+        "IsUnlocked": true
+      },
+      {
+        "LookUpKey": "zapture",
+        "IsUnlocked": true
+      }
+    ],
+    "PlantUpgradeOverrides": [
+      {
+        "LookUpKey": "bambooshoots",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "beatchoy",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "blockwood",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "bonkchoy",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "bopchoy",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "buzzchoy",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "cabbarrage",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "cabbagepult",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "cabbagevolt",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "catapulp",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "chainsawgrass",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "chucknut",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "coldslaw",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "dangerine",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "devastater",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "electricpeashooter",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "endurian",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "exploj",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "freezarsalad",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "gatlingpea",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "giantsunshroom",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "goldenyukon",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "gremonade",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "iceweed",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "iceberglettuce",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "juggernut",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "jumbrellaleaf",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "lightningreed",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "limebomb",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "lychee",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "manglekelp",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "masheddestruction",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "megasunshroom",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "nippycabbage",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "numbingcabbage",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "orangecrushroom",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "peagloo",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "peanut",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "peashooter",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "pineneedler",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "potatomine",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "prickerelweed",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "puffshroom",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "punkshocker",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "quillshot",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "quillerqueen",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "repeater",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "sawgrass",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "slawslinger",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "slingpea",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "snowconeifer",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "snowpea",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "solarpea",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "speargrass",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "spikeweed",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "strikehorn",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "sunshroom",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "suntower",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "sunflower",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "sunflowerseed",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "tallnut",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "tanglekelp",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "tanglepult",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "threepeanut",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "tinglingpult",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "twinsunflower",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "umbrellaleaf",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "wallnut",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "wintergreens",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "wranglekelp",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "zaptail",
+        "UpgradeLevel": 10
+      },
+      {
+        "LookUpKey": "zapture",
+        "UpgradeLevel": 10
+      }
+    ],
+    "HasStartingSunOverride": true,
+    "StartingSunOverride": 9999,
+    "HasUnitCooldownOverrideMultiplier": true,
+    "UnitCooldownOverrideMultiplierAsPercent": 1
+  },
+  "Spawns": [],
+  "RoadTripLevel": {
+    "DifficultyRating": 3000,
+    "PerLevelCombatModifiers": [
+      {
+        "CombatModifierStacks": {
+          "CombatModifierId": 1163751160,
+          "NumStacks": 1
+        }
+      }
+    ],
+    "IsBossLevel": true
+  },
+  "_builder": {
+    "v": 4,
+    "level": 2,
+    "name": "Silly 3 bosses",
+    "map": "frontyard_5x12",
+    "time": "day",
+    "mechanics": [
+      16,
+      17,
+      13,
+      9
+    ],
+    "events": [],
+    "mowers": 1,
+    "preview": [
+      "z:buzzboxspawner",
+      "z:esgargot",
+      "z:shocktopus",
+      "m:16",
+      "m:17",
+      "m:13",
+      "m:9"
+    ],
+    "team": {
+      "max": 5,
+      "pre": [],
+      "unlocks": [],
+      "freeLogs": 0
+    },
+    "sun": {
+      "start": 9999,
+      "firstMs": null,
+      "intervalMs": null,
+      "noFalling": false,
+      "cooldown": 1,
+      "nightRate": 0
+    },
+    "zombies": {
+      "pool": [
+        "conehead",
+        "browncoat",
+        "buckethead",
+        "beachbrowncoat",
+        "beachconehead",
+        "beachbuckethead",
+        "hiker",
+        "hikerconehead",
+        "hikerbuckethead"
+      ],
+      "featured": [],
+      "special": [
+        "buzzboxspawner",
+        "esgargot",
+        "shocktopus"
+      ],
+      "level": 1
+    },
+    "zombieStats": [
+      {
+        "key": "conehead",
+        "tier": 2,
+        "power": 532,
+        "weight": 20,
+        "featured": null,
+        "maxWave": null,
+        "maxLevel": null,
+        "posMin": null,
+        "posMax": null,
+        "lanes": []
+      },
+      {
+        "key": "browncoat",
+        "tier": 1,
+        "power": 266,
+        "weight": 38,
+        "featured": null,
+        "maxWave": null,
+        "maxLevel": null,
+        "posMin": null,
+        "posMax": null,
+        "lanes": []
+      },
+      {
+        "key": "buckethead",
+        "tier": 3,
+        "power": 798,
+        "weight": 38,
+        "featured": null,
+        "maxWave": null,
+        "maxLevel": null,
+        "posMin": null,
+        "posMax": null,
+        "lanes": []
+      },
+      {
+        "key": "beachbrowncoat",
+        "tier": 1,
+        "power": 1152,
+        "weight": 38,
+        "featured": null,
+        "maxWave": null,
+        "maxLevel": null,
+        "posMin": null,
+        "posMax": null,
+        "lanes": []
+      },
+      {
+        "key": "beachconehead",
+        "tier": 2,
+        "power": 532,
+        "weight": 38,
+        "featured": null,
+        "maxWave": null,
+        "maxLevel": null,
+        "posMin": null,
+        "posMax": null,
+        "lanes": []
+      },
+      {
+        "key": "beachbuckethead",
+        "tier": 3,
+        "power": 798,
+        "weight": 38,
+        "featured": null,
+        "maxWave": null,
+        "maxLevel": null,
+        "posMin": null,
+        "posMax": null,
+        "lanes": []
+      },
+      {
+        "key": "hiker",
+        "tier": 1,
+        "power": 266,
+        "weight": 6,
+        "featured": null,
+        "maxWave": null,
+        "maxLevel": null,
+        "posMin": null,
+        "posMax": null,
+        "lanes": []
+      },
+      {
+        "key": "hikerconehead",
+        "tier": 2,
+        "power": 538,
+        "weight": 38,
+        "featured": null,
+        "maxWave": null,
+        "maxLevel": null,
+        "posMin": null,
+        "posMax": null,
+        "lanes": []
+      },
+      {
+        "key": "hikerbuckethead",
+        "tier": 3,
+        "power": 798,
+        "weight": 38,
+        "featured": null,
+        "maxWave": null,
+        "maxLevel": null,
+        "posMin": null,
+        "posMax": null,
+        "lanes": []
+      }
+    ],
+    "zombieActions": [],
+    "waves": [
+      {
+        "start": 0,
+        "dur": 1,
+        "diff": 1,
+        "huge": false,
+        "featured": false
+      },
+      {
+        "start": 1.5,
+        "dur": 16,
+        "diff": 2,
+        "huge": false,
+        "featured": false
+      },
+      {
+        "start": 17.5,
+        "dur": 16,
+        "diff": 2,
+        "huge": false,
+        "featured": false
+      },
+      {
+        "start": 33.5,
+        "dur": 16,
+        "diff": 3,
+        "huge": false,
+        "featured": false
+      },
+      {
+        "start": 49.5,
+        "dur": 16,
+        "diff": 4,
+        "huge": false,
+        "featured": false
+      },
+      {
+        "start": 65.5,
+        "dur": 16,
+        "diff": 5,
+        "huge": false,
+        "featured": false
+      },
+      {
+        "start": 81.5,
+        "dur": 16,
+        "diff": 16,
+        "huge": true,
+        "featured": true
+      },
+      {
+        "start": 97.5,
+        "dur": 16,
+        "diff": 7,
+        "huge": false,
+        "featured": false
+      },
+      {
+        "start": 113.5,
+        "dur": 16,
+        "diff": 8,
+        "huge": false,
+        "featured": false
+      },
+      {
+        "start": 129.5,
+        "dur": 16,
+        "diff": 9,
+        "huge": false,
+        "featured": false
+      },
+      {
+        "start": 145.5,
+        "dur": 16,
+        "diff": 29,
+        "huge": true,
+        "featured": true
+      },
+      {
+        "start": 161.5,
+        "dur": 16,
+        "diff": 11,
+        "huge": false,
+        "featured": false
+      },
+      {
+        "start": 177.5,
+        "dur": 16,
+        "diff": 12,
+        "huge": false,
+        "featured": false
+      },
+      {
+        "start": 194.5,
+        "dur": 16,
+        "diff": 13,
+        "huge": false,
+        "featured": false
+      },
+      {
+        "start": 210.5,
+        "dur": 20,
+        "diff": 42,
+        "huge": true,
+        "featured": true
+      }
+    ],
+    "spawns": [],
+    "hugeTimes": [],
+    "plantActions": [],
+    "customTags": [],
+    "actions": [],
+    "prespawn": [],
+    "slot": {
+      "hazards": [],
+      "boss": true
+    },
+    "plantLevel": 10,
+    "previewSlots": {
+      "z": [
+        "z:buzzboxspawner",
+        "z:esgargot",
+        "z:shocktopus",
+        "m:16",
+        "m:17"
+      ],
+      "m": [
+        "m:13",
+        "m:9",
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+}
