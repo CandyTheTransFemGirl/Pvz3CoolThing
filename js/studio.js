@@ -395,35 +395,21 @@ function crRender(){const area=$('crRows');area.replaceChildren();crBattle=crFie
  if(!count)shared.textContent='No recognized shared item quantities in this track.';
  $('crStatus').textContent=entries.length+' editable item payout(s) in '+crModes[Number($('crMode').value)].name+' / battle '+(Number($('crBattle').value)+1)+'. Other reward types and conditions are preserved.';
 }
+function crSimpleRewardGroup(g){
+ const meta=crChild(g,1),entries=crFields(g.children||[],2);
+ return meta?.children?.length===1&&crChild(meta,3)?.wire===2&&crChild(meta,3).value?.length===0&&entries.length>0&&entries.every(e=>{const v=crNestedItem(e);return v&&!v.wrapped&&e.children?.length===1&&v.outer.children?.length===1});
+}
 function crCreateReward(id,quantity){
- if(crBattleRewards(crBattle).some(r=>r.wrapped))throw Error("This battle has native wrapped payouts. Edit the existing item and quantity instead of adding a direct payout. Native metadata is preserved.");
- if($('crRewardFlag').checked && !crChild(crBattle,12)){crBattle.children.push(makeField(12,0,1));crMark(crBattle)}
- // Build direct first-clear item rewards using MainAdventure battle 1's known
- // uncomplicated group shape. Never inherit conditional reward entries from other battles.
- const main=crModes.find(m=>/mainadventure/i.test(crText(crChild(m.node,2))||m.name||''))
-   ||crModes.find(m=>/mainadventure/i.test(m.name||''));
- if(!main)throw Error('MainAdventure reward template unavailable');
- const first=crFields(main.node.children||[],4)[0];
- const templateGroup=crFields(first?.children||[],8).find(g=>crFields(g.children||[],2).some(e=>crNestedItem(e)));
- if(!templateGroup)throw Error('Adventure Level 1 First Clear template not found');
- const templateEntry=crFields(templateGroup.children||[],2).find(e=>crNestedItem(e));
- if(!templateEntry)throw Error('Level 1 has no supported item reward entry');
+ const own=crFields(crBattle.children||[],8).find(crSimpleRewardGroup);
+ const ordered=[crBattle,...crModes.flatMap(m=>crFields(m.node.children||[],4))];
+ const templateGroup=own||ordered.flatMap(b=>crFields(b.children||[],8)).find(crSimpleRewardGroup);
+ if(!templateGroup)throw Error('No compatible unconditional first-clear item template found in the imported tracks. Existing native payouts can still be edited; no data was changed.');
+ const templateEntry=crFields(templateGroup.children||[],2).find(e=>{const v=crNestedItem(e);return v&&!v.wrapped});
  const entry=cloneField(templateEntry),v=crNestedItem(entry);
  v.id.value=BigInt(id);v.count.value=BigInt(quantity);v.id.changed=true;v.count.changed=true;
- // Only add to a matching simple group. Groups containing conditions must not be reused.
- const simpleGroup=crFields(crBattle.children||[],8).find(g=>{
-   const meta=crChild(g,1);
-   return meta?.children?.length===1&&crChild(meta,3)?.wire===2&&
-     crChild(meta,3).value?.length===0&&
-     crFields(g.children||[],2).every(e=>!!crNestedItem(e));
- });
- if(simpleGroup){simpleGroup.children.push(entry);crMark(simpleGroup)}
- else{
-   const group=cloneField(templateGroup);
-   group.children=group.children.filter(f=>f.num!==2);
-   group.children.push(entry);group.changed=true;
-   crBattle.children.push(group);crMark(crBattle);
- }
+ if(own){own.children.push(entry);crMark(own)}
+ else{const group=cloneField(templateGroup);group.children=group.children.filter(f=>f.num!==2);group.children.push(entry);group.changed=true;crBattle.children.push(group);crMark(crBattle)}
+ if($('crRewardFlag').checked&&!crChild(crBattle,12)){crBattle.children.push(makeField(12,0,1));crMark(crBattle)}
 }
 $('crLoad').onclick=async()=>{try{await crInitialize()}catch(e){$('crStatus').textContent='Reward loading failed: '+e.message;console.error(e)}};
 const crOldChooseLevel=chooseLevel;
